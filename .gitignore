@@ -1,0 +1,35 @@
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+api_key.txt
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# AI model weights
+*.pt
+*.pth
+*.onnx
+*.gguf
+
+# Training artifacts
+runs/
+wandb/
+
+# Third-party raw datasets
+data/raw/
+datasets/
+
+# Temporary files
+*.tmp
+.DS_Store
+Thumbs.db

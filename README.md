@@ -16,3 +16,4 @@ Only the starter notebook and research protocols are included. Digital twin and 
 
 ## Citation and licensing
 See CITATION.cff. DOI pending. Code license pending author approval. Third-party datasets and model weights retain their own terms; do not redistribute without permission.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24847598.svg)](https://doi.org/10.5281/zenodo.24847598)

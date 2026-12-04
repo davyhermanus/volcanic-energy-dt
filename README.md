@@ -16,15 +16,14 @@ Read `01_dataset/README.md` before opening `02_colab/Colab_F1.ipynb` in Google C
 Only the starter notebook and research protocols are included. Digital twin and LLM integration are planned, not validated. No actual metric values are reported. Visual detections are unverified cues, not evidence of electrical damage or gas concentration. The prototype is not an operational control system.
 
 ## Citation and licensing
-See CITATION.cff. DOI pending. Code license pending author approval. Third-party datasets and model weights retain their own terms; do not redistribute without permission.
-## Research Archive
 
-The research software is archived in Zenodo.
+See CITATION.cff for academic citation information.
 
-- DOI: https://doi.org/10.5281/zenodo.24847598
-- Initial release: v0.1.0
-- Status: Research initialization and experimental preparation.
+Research archive DOI:
+https://doi.org/10.5281/zenodo.24847598
 
-No new empirical performance results are claimed
-in the initial release.
+Code license is pending author approval.
+Third-party datasets and model weights retain their
+own licensing terms and must not be redistributed
+without permission.
 

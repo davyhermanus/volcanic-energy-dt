@@ -1,5 +1,5 @@
 # VolcanicEnergy-DT
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24847598.svg)](https://doi.org/10.5281/zenodo.24847598)
 Research initialization (v0.1.0, 2026-12-04). Work in progress; no new experimental results are claimed.
 
 ## Objective
@@ -16,4 +16,5 @@ Only the starter notebook and research protocols are included. Digital twin and 
 
 ## Citation and licensing
 See CITATION.cff. DOI pending. Code license pending author approval. Third-party datasets and model weights retain their own terms; do not redistribute without permission.
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24847598.svg)](https://doi.org/10.5281/zenodo.24847598)
+<img width="1069" height="692" alt="image" src="https://github.com/user-attachments/assets/f98c7b52-3ece-4ed4-ac08-d5a1a10929f7" />
+

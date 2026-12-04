@@ -1,0 +1,2 @@
+# F0 — Dataset audit
+Candidate sources only; no claims of verified real-world provenance. Record original source, version, task, class definitions, counts, license, collection method, geographic coverage, synthetic/augmentation status, duplicate leakage and split method before use. Include energy-infrastructure datasets as well as hazard cues. Do not infer asset damage from unrelated hazard images.

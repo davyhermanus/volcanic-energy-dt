@@ -1,0 +1,4 @@
+dataset_id,url,version,task,classes,license,provenance,train_count,val_count,test_count,status
+disaster,https://universe.roboflow.com/princess-queen/disaster-sgvdv,,,,,,,,,candidate_unverified
+drone_fire_smoke,https://universe.roboflow.com/yangin-pjx4c/drone-fire-smoke-o58av,,,,,,,,,candidate_unverified
+volcano,https://universe.roboflow.com/hoshi/volcani-eruption-prediction,,,,,,,,,candidate_unverified

@@ -16,5 +16,14 @@ Only the starter notebook and research protocols are included. Digital twin and 
 
 ## Citation and licensing
 See CITATION.cff. DOI pending. Code license pending author approval. Third-party datasets and model weights retain their own terms; do not redistribute without permission.
-<img width="1069" height="692" alt="image" src="https://github.com/user-attachments/assets/f98c7b52-3ece-4ed4-ac08-d5a1a10929f7" />
+## Research Archive
+
+The research software is archived in Zenodo.
+
+- DOI: https://doi.org/10.5281/zenodo.24847598
+- Initial release: v0.1.0
+- Status: Research initialization and experimental preparation.
+
+No new empirical performance results are claimed
+in the initial release.
 

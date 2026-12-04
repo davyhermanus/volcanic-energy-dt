@@ -1,5 +1,6 @@
 # VolcanicEnergy-DT
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24847598.svg)](https://doi.org/10.5281/zenodo.24847598)
+
 Research initialization (v0.1.0, 2026-12-04). Work in progress; no new experimental results are claimed.
 
 ## Objective

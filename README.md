@@ -69,3 +69,4 @@ Third-party datasets and pretrained models remain subject to their original lice
 ## Citation
 
 See CITATION.cff for citation information.
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24847597.svg)](https://doi.org/10.5281/zenodo.24847597)

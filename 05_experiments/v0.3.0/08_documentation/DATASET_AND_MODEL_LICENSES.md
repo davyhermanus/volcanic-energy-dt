@@ -1,0 +1,6 @@
+# Third-party rights review
+- InsPLAD v1: CC BY-NC 3.0, per https://data.mendeley.com/datasets/5n3fjgvfyz/1 . Retain attribution and noncommercial restrictions. Raw data and derived labels withheld.
+- Ultralytics: AGPL-3.0 by default, including trained models according to https://www.ultralytics.com/license . Review corresponding-source obligations and compatibility before licensing or distributing code and weights; do not assume a permissive license is sufficient.
+- VIGIA: https://huggingface.co/SophieGif/VIGIA-PlumeNet and https://doi.org/10.57932/8ac59604-c48c-4e1f-b898-4ec7627276f4 . The model repository currently declares CC0-1.0 (checked 2026-12-07); this does not establish rights over individual source images or all derived records. Public availability alone does not establish redistribution rights. Confirm exact dataset, per-image rights and checkpoint license. Withhold all images, masks and weights.
+- DINOv2: https://github.com/facebookresearch/dinov2 ; inspect LICENSE at pinned commit before redistribution. Source tree not bundled.
+- Project-authored code and documentation: final license requires rights-holder approval. No blanket license assigned by this package. Detailed per-image metrics, filenames and observation records need review before public release.

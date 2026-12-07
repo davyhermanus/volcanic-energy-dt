@@ -1,0 +1,1 @@
+digraph G { graph [rankdir=TB,bgcolor="white",pad=0.2]; node [shape=box,fontname="DejaVu Sans Bold",fontsize=13,penwidth=2,margin="0.18,0.12"]; edge [penwidth=2]; n0 [label="Observation API (planned)"];n1 [label="Digital Twin state (planned)"];n2 [label="UAV verification scheduler (planned)"];n3 [label="Grounded LLM / dashboard (planned)"];n0->n1;n1->n2;n2->n3;}

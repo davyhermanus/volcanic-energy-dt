@@ -1,0 +1,13 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontStyle bold
+skinparam ArrowThickness 2
+rectangle "Asset / volcanic evidence (tested)" as N0
+rectangle "Solar / weather (planned)" as N1
+rectangle "Multi-source fusion (planned)" as N2
+rectangle "Risk prioritization (planned)" as N3
+N0 --> N1
+N1 --> N2
+N2 --> N3
+@enduml

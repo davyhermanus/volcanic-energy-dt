@@ -1,0 +1,4 @@
+# Experimental methodology
+F1A: consolidate duplicated COCO image references, review redundant same-class boxes, quarantine near-duplicate and shared proxy groups against holdout; group-based development split. Final train 4582, internal validation 1149, holdout 2626. YOLOv8n at 320 pixels, 50 epochs; frozen checkpoint evaluated under original, JPEG control, three uniform haze levels, blur and combined degradation. See archived evaluation protocol for settings.
+
+F1C: 247 source images (138 train, 53 validation, 56 test); no retraining. DINOv2-S/14 with registers, linear 384→512, ReLU, bilinear feature upsampling to 74×74, 6-channel 3×3 convolution; input 518 square and ImageNet normalization. Select among eight candidates using pooled native-resolution macro IoU on 52 validation images. Freeze C4_imagenet before test evaluation. Evidence extraction computes native mask fractions and grid-level entropy normalized by ln(6). Grouped indicators are exploratory.

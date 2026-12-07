@@ -1,0 +1,13 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontStyle bold
+skinparam ArrowThickness 2
+rectangle "VIGIA data and weights" as N0
+rectangle "Strict loading / candidate validation" as N1
+rectangle "Frozen C4 test / benchmark" as N2
+rectangle "Structured evidence extraction" as N3
+N0 --> N1
+N1 --> N2
+N2 --> N3
+@enduml

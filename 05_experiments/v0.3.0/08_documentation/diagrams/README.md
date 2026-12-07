@@ -1,0 +1,1 @@
+PlantUML and DOT sources describe the same simplified flows. SVG/PNG/PDF were rendered with Graphviz DOT, not PlantUML. Planned modules are explicitly labeled. The overall framework is conceptual; diagrams do not establish implementation.

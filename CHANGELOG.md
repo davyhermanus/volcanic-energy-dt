@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.3.0 — Release Candidate
+## v0.3.0 — 2026-12-07 - Published Release
 
 - Added InsPLAD dataset auditing, cleaning, and split preparation.
 

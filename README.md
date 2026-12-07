@@ -1,6 +1,6 @@
 # VolcanicEnergy-DT
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24847598.svg)](https://doi.org/10.5281/zenodo.24847598)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24919108.svg)](https://doi.org/10.5281/zenodo.24919108)
 
 **Version 0.3.0 — Energy Asset Detection and Volcanic Environmental Evidence**
 
@@ -58,7 +58,7 @@ The integrated Digital Twin and LLM Copilot have not yet been experimentally val
 Initial research archive (v0.1.0):
 https://doi.org/10.5281/zenodo.24847598
 
-The version-specific DOI for v0.3.0 will be added after publication.
+The version-specific DOI for v0.3.0 is https://doi.org/10.5281/zenodo.24919108 (published December 7, 2026).
 
 ## Licensing
 

@@ -1,0 +1,73 @@
+{
+  "checkpoint": "D:\\VolcanicEnergy-DT\\runs\\F1A\\E1_YOLOv8n_320_Full\\weights\\best.pt",
+  "checkpoint_sha256": "65e9ffc255ee9a42219d787df7bbbbea09d180467ab2af71d2276cb58caef77d",
+  "source": "same-source previously audited frozen holdout; no further model selection",
+  "scenarios": [
+    {
+      "name": "S0_original",
+      "haze_alpha": null,
+      "blur_sigma_px": null
+    },
+    {
+      "name": "S0_jpeg_control",
+      "haze_alpha": 0.0,
+      "blur_sigma_px": 0.0
+    },
+    {
+      "name": "S1_light_haze",
+      "haze_alpha": 0.15,
+      "blur_sigma_px": 0.0
+    },
+    {
+      "name": "S2_medium_haze",
+      "haze_alpha": 0.35,
+      "blur_sigma_px": 0.0
+    },
+    {
+      "name": "S3_heavy_haze",
+      "haze_alpha": 0.6,
+      "blur_sigma_px": 0.0
+    },
+    {
+      "name": "S4_blur",
+      "haze_alpha": 0.0,
+      "blur_sigma_px": 2.0
+    },
+    {
+      "name": "S5_combined",
+      "haze_alpha": 0.35,
+      "blur_sigma_px": 2.0
+    }
+  ],
+  "haze_formula": "I_out = round((1-alpha)*I + alpha*220), uint8; uniform veil, not physical ash model",
+  "blur": "Gaussian blur at native resolution; applied after haze",
+  "jpeg_quality": 95,
+  "settings": {
+    "imgsz": 320,
+    "batch": 2,
+    "device": 0,
+    "workers": 0,
+    "half": false,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "augment": false,
+    "rect": true,
+    "plots": true,
+    "split": "val",
+    "verbose": false,
+    "seed": 42
+  },
+  "torch": "2.7.1+cu118",
+  "ultralytics": "8.3.200",
+  "opencv": "5.1.0",
+  "gpu": "NVIDIA GeForce GTX 1050",
+  "training": false,
+  "precision_recall_note": "Ultralytics reported P/R at scenario-specific mean-F1 operating point; not fixed-threshold operational recall.",
+  "limitations": [
+    "Synthetic visibility stress only, not real volcanic imagery",
+    "No cross-site validation",
+    "Single training seed",
+    "Latency is validator timing, not end-to-end UAV latency"
+  ]
+}

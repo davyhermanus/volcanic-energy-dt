@@ -1,0 +1,13 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontStyle bold
+skinparam ArrowThickness 2
+rectangle "F1A asset detection (tested)" as N0
+rectangle "F1C volcanic evidence (tested)" as N1
+rectangle "Evidence fusion (planned)" as N2
+rectangle "Digital Twin / LLM (planned)" as N3
+N0 --> N1
+N1 --> N2
+N2 --> N3
+@enduml

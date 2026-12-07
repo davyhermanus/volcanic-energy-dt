@@ -1,0 +1,13 @@
+@startuml
+skinparam monochrome true
+skinparam shadowing false
+skinparam defaultFontStyle bold
+skinparam ArrowThickness 2
+rectangle "InsPLAD source" as N0
+rectangle "Audit / cleaning / group split" as N1
+rectangle "YOLOv8n training" as N2
+rectangle "Frozen holdout and stress tests" as N3
+N0 --> N1
+N1 --> N2
+N2 --> N3
+@enduml

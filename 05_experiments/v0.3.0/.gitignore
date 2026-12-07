@@ -1,0 +1,13 @@
+# Keep raw data and third-party dependencies out of public git
+datasets/
+models/
+.venv*/
+__pycache__/
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.zip
+.env
+.env.*
+*.pem
+*.key

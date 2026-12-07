@@ -1,29 +1,71 @@
 # VolcanicEnergy-DT
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24847598.svg)](https://doi.org/10.5281/zenodo.24847598)
 
-Research initialization (v0.1.0, 2026-12-04). Work in progress; no new experimental results are claimed.
+**Version 0.3.0 — Energy Asset Detection and Volcanic Environmental Evidence**
 
-## Objective
-Digital twin and local LLM copilot for critical energy situational awareness under volcanic disruption with risk-prioritized UAV verification. Energy continuity is the primary application; volcanic hazards are stressors.
+## Research Objective
 
-## Workflow
-Dataset provenance audit → Colab perception → Streamlit simulation twin → local LLM advisory evaluation → integrated evaluation.
+Digital Twin and Local LLM Copilot for Critical Energy Situational Awareness Under Volcanic Disruption with Risk-Prioritized UAV Verification.
 
-## Getting started
-Read `01_dataset/README.md` before opening `02_colab/Colab_F1.ipynb` in Google Colab. Candidate dataset identifiers are provisional. Use GPU and enter the Roboflow key privately when prompted. Do not train until dataset provenance, license, classes and splits are confirmed.
+Energy infrastructure continuity is the primary research objective, while volcanic disruption is considered an environmental stressor.
 
-## Status
-Only the starter notebook and research protocols are included. Digital twin and LLM integration are planned, not validated. No actual metric values are reported. Visual detections are unverified cues, not evidence of electrical damage or gas concentration. The prototype is not an operational control system.
+## Research Progress
 
-## Citation and licensing
+| Module | Description | Status |
+|---|---|---|
+| F0 | Hardware and software validation | Completed |
+| F1A | InsPLAD energy asset detection | Experiments completed |
+| F1B | DeepSolarEye solar power loss estimation | Planned |
+| F1C | Volcanic segmentation and environmental evidence | Experiments completed |
+| F1D | Meteorological evidence | Planned |
+| F2 | Risk-aware Digital Twin | Planned |
+| F3 | Local LLM Copilot | Planned |
+| F4 | Integrated system evaluation | Planned |
 
-See CITATION.cff for academic citation information.
+## Experimental Results
 
-Research archive DOI:
+| Metric | Result |
+|---|---:|
+| InsPLAD internal validation mAP50 | 77.91% |
+| InsPLAD holdout mAP50 | 68.56% |
+| InsPLAD holdout mAP50-95 | 51.92% |
+| Volcanic segmentation validation mIoU | 54.84% |
+| Volcanic segmentation test mIoU | 46.35% |
+| Volcanic segmentation test pixel accuracy | 90.09% |
+| F1C GPU acceleration over CPU (8 validation images) | 3.23x |
+| CPU-GPU mask agreement on eight benchmark images | 100% |
+| Environmental observation records | 108 |
+
+## Reproducibility Package
+
+The experimental package is located in:
+
+[05_experiments/v0.3.0](05_experiments/v0.3.0)
+
+It contains selected experimental scripts, notebooks, configurations, aggregate numerical results, scientific documentation, and editable architecture diagrams. Detailed VIGIA reports and third-party data and weights are withheld. Static checks have passed; independent installation and end-to-end reproduction remain unverified. Publication clearance is pending.
+
+## Scientific Limitations
+
+The volcanic segmentation implementation is a reconstructed architecture using pretrained weights. Equivalence to the original forward implementation has not been verified.
+
+Visual evidence does not directly measure physical ash concentration, electrical damage, or infrastructure risk. Prediction confidence is not calibrated.
+
+The integrated Digital Twin and LLM Copilot have not yet been experimentally validated.
+
+## Research Archive
+
+Initial research archive (v0.1.0):
 https://doi.org/10.5281/zenodo.24847598
 
-Code license is pending author approval.
-Third-party datasets and model weights retain their
-own licensing terms and must not be redistributed
-without permission.
+The version-specific DOI for v0.3.0 will be added after publication.
 
+## Licensing
+
+The selected licensing policy is AGPL-3.0 for authorized project source code and CC BY 4.0 for authorized project documentation, diagrams, and experimental results.
+
+Third-party datasets and pretrained models remain subject to their original licenses.
+
+## Citation
+
+See CITATION.cff for citation information.

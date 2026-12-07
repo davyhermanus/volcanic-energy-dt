@@ -1,0 +1,2 @@
+# Hardware benchmark
+F0 passed: Windows build 26200, Python 3.11.7, RAM 15.92 GiB, GTX 1050 2 GiB, driver 582.28, PyTorch 2.7.1+cu118. F1C FP32 batch 1: eight validation images, three repetitions, three warmups. CPU mean 315.17 ms, GPU 97.63 ms, speedup 3.23x; GPU peak allocated 118.10 MiB, reserved 146 MiB. Pixel agreement 100% on eight images only. Timing begins with normalized CPU tensor and ends with native-resolution CPU mask; excludes decoding, preprocessing, loading, disk and network. The original detailed benchmark JSON and CSV are retained privately.

@@ -1,0 +1,1 @@
+digraph G { graph [rankdir=TB,bgcolor="white",pad=0.2]; node [shape=box,fontname="DejaVu Sans Bold",fontsize=13,penwidth=2,margin="0.18,0.12"]; edge [penwidth=2]; n0 [label="Asset / volcanic evidence (tested)"];n1 [label="Solar / weather (planned)"];n2 [label="Multi-source fusion (planned)"];n3 [label="Risk prioritization (planned)"];n0->n1;n1->n2;n2->n3;}

@@ -1,6 +1,6 @@
 # VolcanicEnergy-DT
 
-**Version 0.5.0 — Phase II Evidence Fusion and Risk-Prioritized UAV Scheduling (release candidate)**
+**Version 0.5.0 — Phase II Evidence Fusion and Risk-Prioritized UAV Scheduling**
 
 ## Research Objective
 
@@ -65,6 +65,7 @@ DeepSolarEye uses a single seed, correlated frames and overlapping evaluation pr
 
 - v0.1.0: https://doi.org/10.5281/zenodo.24847598
 - v0.3.0 (published December 7, 2026): https://doi.org/10.5281/zenodo.24919108
+- v0.5.0: https://doi.org/10.5281/zenodo.24988658
 - All versions: https://doi.org/10.5281/zenodo.24847597
 - v0.4.0: https://doi.org/10.5281/zenodo.24981110
 

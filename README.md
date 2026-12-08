@@ -76,7 +76,7 @@ ERA5 hourly data on single levels: Copernicus Climate Change Service (C3S), ECMW
 
 ## Citation
 
-See CITATION.cff. The v0.4.0 citation is provisional until release and DOI registration.
+See CITATION.cff. Version 0.4.0 was published on December 8, 2026, with DOI 10.5281/zenodo.24981110.
 [![All versions DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24847597.svg)](https://doi.org/10.5281/zenodo.24847597)
 
 

@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software or experimental results, please cite this repository."
 title: "Digital Twin and Local LLM Copilot for Critical Energy Situational Awareness Under Volcanic Disruption with Risk-Prioritized UAV Verification"
 version: "0.4.0"
+doi: "10.5281/zenodo.24981110"
+date-released: 2026-12-08
 type: software
 authors:
   - family-names: Hermanus

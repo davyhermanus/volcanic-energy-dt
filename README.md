@@ -1,6 +1,6 @@
 # VolcanicEnergy-DT
 
-**Version 0.4.0 — Phase I Empirical Evidence (release candidate)**
+**Version 0.5.0 — Phase II Evidence Fusion and Risk-Prioritized UAV Scheduling (release candidate)**
 
 ## Research Objective
 
@@ -17,12 +17,12 @@ Energy infrastructure continuity is the primary research objective, while volcan
 | F1B | DeepSolarEye solar power loss estimation | Offline experiments completed |
 | F1C | Volcanic segmentation and environmental evidence | Offline experiments completed |
 | F1D | ERA5 meteorological evidence | Offline processing completed |
-| F2 | Multi-source evidence fusion | Planned |
-| F3 | Risk engine and UAV verification | Planned |
+| F2 | Multi-source evidence fusion | Controlled evidence integration completed |
+| F3 | Risk engine and UAV verification | Simulation experiments completed |
 | F4 | Functional Digital Twin | Planned |
 | F5 | Local LLM Copilot | Previously tested locally; reactivation and evaluation pending |
 | F6A | Streamlit Command Centre | Existing prototype; enhancement pending |
-| F6B | Mobile application | Required artifact; implementation pending |
+| F6B | Responsive Web Application (PWA) | Implementation pending |
 | F7 | Integrated scientific evaluation | Planned |
 | F8 | Final reproducibility package | Planned |
 
@@ -59,14 +59,14 @@ Raw third-party data, model weights, private prediction tables and internal revi
 
 The volcanic segmentation implementation is a reconstructed architecture using pretrained weights; equivalence to the original forward implementation has not been verified. Visual evidence does not directly measure physical ash concentration, electrical damage or infrastructure risk. Prediction confidence is not calibrated.
 
-DeepSolarEye uses a single seed, correlated frames and overlapping evaluation protocols; cross-day near-duplicates and acquisition sessions have not been fully audited. High-loss threshold 0.6 is exploratory; solar FPR is not citywide FAR. Solar evidence is not ash-specific. ERA5 is regional historical reanalysis, not flight clearance. Weather restriction percentages refer to grid-hours, not mission failures. Historical sources are not synchronized observations. Integrated Digital Twin, UAV verification, LLM and mobile application performance remain unvalidated.
+DeepSolarEye uses a single seed, correlated frames and overlapping evaluation protocols; cross-day near-duplicates and acquisition sessions have not been fully audited. High-loss threshold 0.6 is exploratory; solar FPR is not citywide FAR. Solar evidence is not ash-specific. ERA5 is regional historical reanalysis, not flight clearance. Weather restriction percentages refer to grid-hours, not mission failures. Historical sources are not synchronized observations. Field UAV verification and integrated Digital Twin, LLM and responsive web application performance remain unvalidated.
 
 ## Research Archive
 
 - v0.1.0: https://doi.org/10.5281/zenodo.24847598
 - v0.3.0 (published December 7, 2026): https://doi.org/10.5281/zenodo.24919108
 - All versions: https://doi.org/10.5281/zenodo.24847597
-- v0.4.0: version-specific DOI pending publication.
+- v0.4.0: https://doi.org/10.5281/zenodo.24981110
 
 ## Licensing and Attribution
 
@@ -83,3 +83,8 @@ See CITATION.cff. Version 0.4.0 was published on December 8, 2026, with DOI 10.5
 ## Phase I Published Archive (v0.4.0)
 
 https://doi.org/10.5281/zenodo.24981110
+
+
+## Phase II - Evidence Fusion and UAV Scheduling
+
+See [Phase II reproducibility supplement](phase2_v050/README.md).

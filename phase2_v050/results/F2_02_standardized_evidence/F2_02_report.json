@@ -1,0 +1,33 @@
+{
+  "stage": "F2_02",
+  "status": "passed",
+  "sources_mapped": 4,
+  "benchmark_metric_rows": 40,
+  "vigia_visual_rows": 108,
+  "weather_rows": 140160,
+  "solar_benchmark_rows": 2,
+  "reference_restricted_rows": 27079,
+  "source_archive_sha256": "b6cd007680c2ada5559a33b8198bbf3025032dadab0f93a3b5e576b339397168",
+  "selected_source_sha256": {
+    "results/F1A_07_frozen_evaluation/evaluation_protocol.json": "89aafa4a55947a4ddec354a2c5fbc6e229fb56ec988b67740a3cb9515f798f95",
+    "results/F1A_07_frozen_evaluation/evaluation_report.json": "7977ea6f53c6bf28f28308ff79210f8252a58d8d888ad805b235244553be53c4",
+    "results/F1C/F1C_04A_validation/full/F1C_04A_report.json": "3b0768490346dde72fc012038e109cafe2cc26990fb2c014b82fef53bf1ccf5c",
+    "results/F1C/F1C_04D_frozen_test/F1C_04D_test_report.json": "30327a7233fb60b8e2d5cdf35f8cbd77382425a589bf6206d4c0d4c87318aa2d",
+    "results/F1C/F1C_04E_benchmark/F1C_04E_benchmark_report.json": "e2f01f8dc51617a5b507ec6602a403a5615b2d06614106068ef6a07c6cc4b2dc",
+    "results/F1C/F1C_05_evidence/F1C_05_evidence_report.json": "859f0a93c0d17fcc28a449284b447d77f54f6c1920eaa59ecd0b4cb5a35f7770"
+  },
+  "previous_output_hash_checks": 4,
+  "fusion_complete": false,
+  "asset_associations_created": 0,
+  "limitations": [
+    "No shared time or asset identity established across sources",
+    "VIGIA visual fractions are not physical ash concentration; confidence is uncalibrated",
+    "InsPLAD and solar metrics are not asset observations",
+    "No live weather or flight clearance"
+  ],
+  "outputs": {
+    "model_benchmark_evidence.csv": "3a9fcfcb29d3e23160c54f324686b777f8ceed7b014c9f31d8e542ef95b546b1",
+    "vigia_visual_evidence.csv": "32988a27dfc1863894d7e253c5c23ea5a77e0f7c986164d273057d654c6eab2e",
+    "evidence_registry.csv": "8535a38c70e12fa4251f5997190cbf074355d34dd07fa01f1a63d07dd4af1e33"
+  }
+}

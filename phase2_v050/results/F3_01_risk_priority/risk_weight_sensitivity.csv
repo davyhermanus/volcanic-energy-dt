@@ -1,0 +1,6 @@
+alert_weight,criticality_weight,min_priority,max_priority,spearman_vs_reference,unique_priority_levels,weather_eligible
+0.0,1.0,0.13999999999999999,0.7200000000000001,1.0,9,90
+0.25,0.75,0.155,0.7400000000000001,1.0,9,90
+0.5,0.5,0.17,0.76,1.0,9,90
+0.75,0.25,0.18500000000000003,0.78,1.0,9,90
+1.0,0.0,0.2,0.8,0.948683298050514,3,90

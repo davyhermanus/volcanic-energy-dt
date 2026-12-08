@@ -1,13 +1,20 @@
 # Changelog
 
-## v0.4.0 — Release candidate
+## v0.5.0 — Evidence Fusion and Risk-Prioritized UAV Scheduling
+- Added F2 evidence contract, source inventory, standardization and controlled replay.
+- Added F3 risk priority, spatial feasibility, baseline scheduling and paired Monte Carlo evaluation.
+- Retained limitations on synthetic inputs, static weather, geometric communications and policy-aligned metrics.
+- Functional Digital Twin, Local LLM and integrated SAI/FAR evaluation remain future release work.
+
+
+## v0.4.0 — 2026-12-08 - Published Release
 
 - Added DeepSolarEye dataset audit, temporal dependence analysis, frozen day-grouped and chronological splits, statistical and irradiance baselines, RGB and multimodal regression, frozen testing, severity-specific detection and CPU/GPU benchmarking.
 - Added ERA5 acquisition, meteorological feature extraction and 24 illustrative weather constraint combinations for 2025.
 - Added aggregate results, experiment plans and integrity manifests in phase1_v040.
 - Documented limitations, including temporal distribution shift and missed high-loss detections.
 - Updated research roadmap: evidence fusion, risk-aware UAV verification, Digital Twin, local LLM reactivation, Streamlit, mobile application and integrated evaluation remain pending.
-- Release DOI, final redistribution clearance and independent end-to-end replication remain pending.
+- Final redistribution clearance and independent end-to-end replication remain pending.
 
 ## v0.3.0 — 2026-12-07 - Published Release
 

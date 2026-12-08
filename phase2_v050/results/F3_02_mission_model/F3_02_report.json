@@ -1,0 +1,30 @@
+{
+  "stage": "F3_02",
+  "status": "passed",
+  "input_hash_checks": 2,
+  "seed": 2026,
+  "scenarios": 180,
+  "parameter_combinations": 243,
+  "evaluations": 43740,
+  "reference_feasible": 89,
+  "reference_weather_eligible": 90,
+  "reference_defer_reasons": {
+    "weather": 90,
+    "none": 89,
+    "endurance": 1
+  },
+  "flight_authorized": 0,
+  "scheduling_complete": false,
+  "assumptions": [
+    "Independent synthetic locations, four bases, nearest base, straight-line roundtrip",
+    "80% usable endurance; constant speed; one minute takeoff/landing allowance",
+    "Communication radius is a geometric proxy, not RF coverage",
+    "Historical weather gate held fixed per scenario; no route-level weather or wind energy model",
+    "No simultaneous demand, actual flight authorization or calibrated energy consumption"
+  ],
+  "outputs": {
+    "mission_candidates_reference.csv": "08927423835e772d46d1a0998bb64792ca0fc5f34dbae0d6dc2fb51bdf9d37c8",
+    "mission_sensitivity.csv": "c4ffdb8ab965f1ca764a1bc2977c19c5c199e1719d63f364c55a21b22f7bacd4",
+    "mission_candidates_all.csv": "2230bbeb168a22492a5c4361d30ef26c93671dfa8cae76a885ae6f9a558f90dc"
+  }
+}

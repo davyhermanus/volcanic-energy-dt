@@ -1,0 +1,24 @@
+{
+  "stage": "F2_00_01",
+  "weather_rows": 140160,
+  "reference_restricted_rows": 27079,
+  "solar_benchmark_rows": 2,
+  "candidate_reports": 22,
+  "integration_complete": false,
+  "candidate_mapping_required": [
+    "InsPLAD",
+    "VIGIA"
+  ],
+  "weather_is_live": false,
+  "solar_is_asset_observation": false,
+  "inputs": {
+    "weather_report": "21a911317ab65de5f9ba63a92ae82d3f11ff6cb7f48481662ac9261eda56a467",
+    "solar_report": "9a91953eae829fed64c98b8d2f2219ddd5057032d84ca610475aa1710e0d843b"
+  },
+  "outputs": {
+    "evidence_contract.json": "236124b7670eae1d46494a02cb7bf0309ea8804e8dcb3db72fdc2aec8010b938",
+    "solar_benchmark_evidence.csv": "d37b329acf5e1c52542c123bfa2ded1de9b3e1382ac2a4def2797e910a94fa6a",
+    "source_inventory.csv": "fa273d514d5a67ad10adacd4a4e53086f084a7588ab4dca862389c085a3c06e3",
+    "weather_evidence.csv": "31bfbe37eaf6248779404ed0607bd5a52432c9503ac3f7cd3f9169f688725cf9"
+  }
+}

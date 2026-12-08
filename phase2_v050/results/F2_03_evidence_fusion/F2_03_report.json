@@ -1,0 +1,37 @@
+{
+  "stage": "F2_03",
+  "status": "passed",
+  "seed": 2026,
+  "input_hash_checks": 7,
+  "input_reports": {
+    "F2_00_01": "cc4ca2020fd876197533469c893c96ad6e78163689277ba98e4a6c71027b1a24",
+    "F2_02": "d4b9dcf75c6dd88c362dca548c7d713bab5b23b675cd276ad0a5e318696c804a"
+  },
+  "synthetic_scenarios": 180,
+  "provenance_links": 270,
+  "weather_replay_links": 180,
+  "visual_replay_links": 90,
+  "restricted_scenarios": 90,
+  "model_context_metrics": 40,
+  "solar_context_rows": 2,
+  "actual_asset_associations": 0,
+  "fusion_mode": "controlled scenario-level evidence assembly",
+  "risk_scoring_complete": false,
+  "real_world_fusion_validated": false,
+  "truth_separated": true,
+  "limitations": [
+    "Balanced factorial design does not estimate real prevalence",
+    "Historical weather and visual records do not share event identity",
+    "Synthetic alerts and criticality are not AI model predictions",
+    "Synthetic labels are for pipeline checks only, not independent validation of risk effectiveness",
+    "No flight clearance or calibrated visual confidence"
+  ],
+  "outputs": {
+    "scenario_evidence.csv": "9a988de036ae42b536d3e8f72659c729932920d1e9b10d51fcb0974e6f01d575",
+    "scenario_provenance.csv": "0b055c1881639e0649dc5ad0888ffbd49d0656d393d624cf86d8b4fd78cde409",
+    "synthetic_ground_truth_private.csv": "b60213634ad9e1e2abe6a7582b7c9590d20fe4cfbb64ca8c18bcf143f5355045",
+    "model_context_metrics.csv": "3a9fcfcb29d3e23160c54f324686b777f8ceed7b014c9f31d8e542ef95b546b1",
+    "solar_context_benchmarks.csv": "d37b329acf5e1c52542c123bfa2ded1de9b3e1382ac2a4def2797e910a94fa6a",
+    "scenario_design_summary.csv": "3edd986ef8b51dac7c3a2b866c01d6e28a75abcd4dfde3fb375f9f6e9c70e3ae"
+  }
+}

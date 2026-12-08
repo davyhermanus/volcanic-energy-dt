@@ -1,0 +1,39 @@
+{
+  "stage": "F3_03",
+  "status": "passed",
+  "input_csv_hash_checks": 2,
+  "scenarios": 180,
+  "feasible": 89,
+  "schedule_rows": 801,
+  "comparison_rows": 27,
+  "policies": [
+    "FIFO",
+    "Alert",
+    "Risk"
+  ],
+  "fleet_sizes": [
+    4,
+    8,
+    16
+  ],
+  "horizons_min": [
+    20,
+    60,
+    120
+  ],
+  "turnaround_min": 5.0,
+  "flight_authorized": 0,
+  "independent_risk_validation": false,
+  "ground_truth_loaded": false,
+  "limitations": [
+    "All requests arrive at zero; FIFO scenario ID order is arbitrary and may be confounded with alert level",
+    "Fixed base assignments and single-target sorties",
+    "Static weather gate, no changing conditions or RF validation",
+    "Risk-weighted measures aligned with policy; not independent failure outcomes",
+    "No field flight or calibrated energy model"
+  ],
+  "outputs": {
+    "mission_schedule.csv": "f45c8111bcbe0d6306fd9fa52959732bf9289441fc906ec234996323796c2c77",
+    "scheduling_comparison.csv": "225e566362525eac1a3011494093940822fe94389e83937b56ea4b27406c5627"
+  }
+}

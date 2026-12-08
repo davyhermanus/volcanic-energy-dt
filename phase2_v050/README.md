@@ -1,0 +1,13 @@
+# Phase II checkpoint v0.5.0 — Evidence fusion and UAV scheduling
+
+Additive release staging for the existing volcanic-energy-dt repository. Not a standalone full reproduction archive. Retain v0.4.0 contents and original licenses. Code notebooks are subject to the repository code license; original synthetic simulation outputs may be released under the existing authorized results license after author approval. Third-party data and derivative permissions are not assumed.
+
+## Results
+Four sources, 140,310 registered records (heterogeneous evidence, not 140,310 physical observations), 180 controlled scenarios, 270 replay links, 243 mission configurations, 43,740 feasibility evaluations, 1,000 randomized queue runs and 27,000 policy/fleet/horizon evaluations. 89 of 180 scenarios feasible in the reference case. No actual flight authorization.
+
+Reference: 8 UAV, 60-minute coverage horizon. Mean risk-weighted completion latency (all feasible missions, not restricted to 60 minutes): FIFO 92.223243, Alert 69.350160, Risk 67.729964 minutes. Conditional paired mean differences: -24.493279 and -1.620196 minutes. These are simulation metrics, not independently validated failure outcomes. All requests arrive at zero; spatial positions, durations and weather gates fixed across Monte Carlo runs.
+
+## Reproduction
+Use Python 3.11+ with numpy, pandas, JupyterLab. Run notebooks in order F2_00_01 R2, F2_02, F2_03, F3_01, F3_02, F3_03, F3_04 from the research project root. Set VE_ROOT to the project root where supported; F3_01 uses current working directory. Copy notebooks to project root or set notebook working directory accordingly. Original output directory names are retained under results/. F2 requires prior F1 source reports, ERA5 features and the original F2_02_source_reports.zip; obtain these through authorized source access or the local research archive. Some intermediate outputs must be regenerated. Do not copy the entire private results directory into a public repository.
+
+The public staging excludes source-report ZIP, per-record historical replay and visual-derived scenario tables, private truth, raw imagery, checkpoints and reviewer documents. Exact full-chain replay requires local inputs; public results alone do not reproduce F2. Notebook code is unchanged except output clearing. Original reports are preserved verbatim; OUTPUT_AUDIT.csv identifies independently verified outputs and missing/excluded files. SHA256SUMS.txt authenticates this staging snapshot only. Existing repository root README, CHANGELOG and CITATION.cff must be updated separately; new Zenodo version DOI must not be guessed.

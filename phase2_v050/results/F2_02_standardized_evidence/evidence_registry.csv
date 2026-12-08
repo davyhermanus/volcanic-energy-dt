@@ -1,0 +1,6 @@
+source,collection,records,scope
+InsPLAD,model_benchmark_evidence.csv,35,aggregate metrics only
+VIGIA,model_benchmark_evidence.csv,5,aggregate metrics only
+VIGIA,vigia_visual_evidence.csv,108,historical image model output; uncalibrated
+ERA5,results\F2_00_01_evidence_contract\weather_evidence.csv,140160,historical reanalysis; not live clearance
+DeepSolarEye,results\F2_00_01_evidence_contract\solar_benchmark_evidence.csv,2,aggregate benchmark only

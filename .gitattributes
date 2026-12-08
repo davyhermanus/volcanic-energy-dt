@@ -1,2 +1,3 @@
 # Preserve exact bytes of the archived experimental package for SHA-256 verification.
 05_experiments/v0.3.0/** -text
+phase2_v050/** -text

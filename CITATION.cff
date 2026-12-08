@@ -1,13 +1,15 @@
 cff-version: 1.2.0
 message: "If you use this software or experimental results, please cite this repository."
-title: "VolcanicEnergy-DT"
-version: "0.3.0"
-doi: "10.5281/zenodo.24919108"
-date-released: 2026-12-07
+title: "Digital Twin and Local LLM Copilot for Critical Energy Situational Awareness Under Volcanic Disruption with Risk-Prioritized UAV Verification"
+version: "0.4.0"
 type: software
 authors:
   - family-names: Hermanus
     given-names: Davy Ronald
+  - family-names: Supangkat
+    given-names: Suhono Harso
+  - family-names: Hidayat
+    given-names: Fadhil
 repository-code: "https://github.com/davyhermanus/volcanic-energy-dt"
 license: AGPL-3.0-only
 keywords:
@@ -18,3 +20,5 @@ keywords:
   - UAV
   - Computer Vision
   - Risk-Aware AI
+  - Solar Energy
+  - Meteorological Reanalysis

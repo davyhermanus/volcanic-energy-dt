@@ -1,0 +1,11 @@
+{
+  "split_frozen": true,
+  "manifest_sha256": {
+    "P1_day_grouped": "c5403d8a58bcbdb2858aec9fb142a4022841cc95beb57b58ee75a5238bfbf608",
+    "P2_chronological": "f50ea8da70c9d8fc9cf6406107e4c847a4d6d256359676a40625c1e83e16de2b"
+  },
+  "primary": "P1_day_grouped",
+  "stress": "P2_chronological",
+  "selection": "validation MAE within each protocol; no test scoring",
+  "limitations": "Full EDA previously inspected; cross-day near duplicates and session overlap not verified; protocols overlap across each other; not independent external tests."
+}

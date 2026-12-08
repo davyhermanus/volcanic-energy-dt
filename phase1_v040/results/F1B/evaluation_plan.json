@@ -1,0 +1,36 @@
+{
+  "manifest_sha256": {
+    "P1_day_grouped": "c5403d8a58bcbdb2858aec9fb142a4022841cc95beb57b58ee75a5238bfbf608",
+    "P2_chronological": "f50ea8da70c9d8fc9cf6406107e4c847a4d6d256359676a40625c1e83e16de2b"
+  },
+  "selected_cnn": {
+    "P1_day_grouped": "E2_rgb",
+    "P2_chronological": "E3_rgb_irradiance"
+  },
+  "selected_baselines": {
+    "P1_day_grouped": {
+      "E0": "E0_median",
+      "E1": "E1_linear"
+    },
+    "P2_chronological": {
+      "E0": "E0_median",
+      "E1": "E1_linear"
+    }
+  },
+  "checkpoint_sha256": {
+    "P1_day_grouped_E2_rgb": "4984ccbf10b5309f03b0477e6ef5dfbe8a2afd5433f4ed8e51e17bcd2fd49079",
+    "P1_day_grouped_E3_rgb_irradiance": "ecc38ed7a41d99e1a82e7bab12fec4f33329323a9b10d246b6184209e5545945",
+    "P2_chronological_E2_rgb": "fbcaf027bda40e020dacb9f0d2c6f49b7f590897475607db5645d5f09417ab43",
+    "P2_chronological_E3_rgb_irradiance": "b81f0338a9599df600e990b9e84c63ac2e75bda35a21acd930025ebb9d6ae473"
+  },
+  "baseline_sha256": {
+    "P1_day_grouped_E0_median": "9b957de675395913bfed1b0de3817db07189504917ee9087bd42eb48dafdb1ab",
+    "P1_day_grouped_E1_linear": "c73d209fd49864631c0b0596de4bc0072236a8f67908b6ab414703ea55ac52ff",
+    "P2_chronological_E0_median": "fc39e17da1f5fd20f92248e237b4d630bbc5300d38202daa88290ab28bab069b",
+    "P2_chronological_E1_linear": "f1571fe946a1e390ad92bced7ae2c7c557ce47bb3006b976fdb11feef0fe5a71"
+  },
+  "severity_threshold": 0.6,
+  "benchmark_batch": 1,
+  "benchmark_samples": 30,
+  "selection": "validation MAE only; all four model families reported; no test tuning"
+}

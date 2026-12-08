@@ -1,0 +1,12 @@
+# Phase I evidence supplement — proposed v0.4.0
+
+This directory supplements, rather than replaces, the existing v0.3.0 repository. It is a release candidate, not a published GitHub or Zenodo record. It contains the DeepSolarEye and ERA5 notebook workflow and aggregate experimental results. InsPLAD/VIGIA artifacts remain in the prior repository; their local source files have not been independently verified in this checkpoint.
+
+## Reproduction
+Run notebooks in order F1B_01, F1B_02, F1B_03, F1B_04, F1B_05_06_FIXED, F1B_07_09 and F1D_01_04 from the local project root. The original notebooks expect `D:\VolcanicEnergy-DT` or the current working directory as project root. Obtain DeepSolarEye from its authorized source, with its original terms, at `datasets/DeepSolarEye/raw/SolarPanelSoilingImageDataset.zip`. ERA5 uses the Copernicus CDS API, dataset DOI 10.24381/cds.adbb2d47; accept its licence and configure credentials locally. No credentials are supplied. Training used Python 3.11.7, torch 2.7.1+cu118, torchvision 0.22.1+cu118, GTX 1050. Other dependencies are imported by notebooks; exact complete environment lock is pending. Model weights, per-image predictions, manifests with individual paths and raw datasets are intentionally excluded. Reproduction requires regenerating these local intermediates. Saved aggregate CSV filenames with `(1)` distinguish the CNN outputs from earlier baseline outputs. Reports document original output hashes; the excluded raw/derived files must be regenerated to check those hashes. This is not independent replication.
+
+## Scope
+Historical datasets are not synchronized observations. Solar high-loss threshold 0.6 is exploratory; solar FPR is not citywide FAR. ERA5 is regional historical reanalysis, not operational flight clearance. No end-to-end DT, UAV mission, LLM or mobile validation is claimed. See JSON reports for limitations.
+
+## Before publication
+Review third-party dataset terms and permission to redistribute derived aggregate results and original code; retain the repository's existing code/documentation licensing, do not relicense third-party material. Verify Copernicus attribution (ERA5 DOI above, Contains modified Copernicus Climate Change Service information 2025). Inspect existing CITATION.cff, author agreement and Zenodo metadata. No raw records, checkpoint binaries, reviewer comments or manuscript are included. Never copy the internal checkpoint into the public repository.

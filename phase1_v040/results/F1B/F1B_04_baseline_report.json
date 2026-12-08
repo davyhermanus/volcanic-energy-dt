@@ -1,0 +1,20 @@
+{
+  "selected": {
+    "P1_day_grouped": {
+      "E0": "E0_median",
+      "E1": "E1_linear"
+    },
+    "P2_chronological": {
+      "E0": "E0_median",
+      "E1": "E1_linear"
+    }
+  },
+  "test_evaluated": false,
+  "selection": "minimum overall validation MAE, separately per protocol",
+  "label_scale": "original",
+  "prediction_clipping": false,
+  "manifest_sha256": {
+    "P1_day_grouped": "c5403d8a58bcbdb2858aec9fb142a4022841cc95beb57b58ee75a5238bfbf608",
+    "P2_chronological": "f50ea8da70c9d8fc9cf6406107e4c847a4d6d256359676a40625c1e83e16de2b"
+  }
+}

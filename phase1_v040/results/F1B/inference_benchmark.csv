@@ -1,0 +1,9 @@
+protocol,model,device,batch,n,median_ms,p95_ms,max_abs_prediction_difference_vs_CPU,scope,cpu_threads
+P1_day_grouped,E2_rgb,cpu,1,30,19.18539998587221,23.882835055701435,0.0,model forward only,6
+P1_day_grouped,E2_rgb,cuda,1,30,4.590699973050505,5.504024989204481,3.5762786865234375e-07,model forward only,6
+P1_day_grouped,E3_rgb_irradiance,cpu,1,30,18.626749981194735,20.60313995461911,0.0,model forward only,6
+P1_day_grouped,E3_rgb_irradiance,cuda,1,30,4.6310999896377325,4.873199958819896,2.8312206268310547e-07,model forward only,6
+P2_chronological,E2_rgb,cpu,1,30,18.679499975405633,33.87771998532114,0.0,model forward only,6
+P2_chronological,E2_rgb,cuda,1,30,4.575400031171739,4.676935006864369,3.8743019104003906e-07,model forward only,6
+P2_chronological,E3_rgb_irradiance,cpu,1,30,18.945600022561848,35.087645059684256,0.0,model forward only,6
+P2_chronological,E3_rgb_irradiance,cuda,1,30,4.628250026144087,5.053419980686157,2.980232238769531e-07,model forward only,6

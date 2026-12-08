@@ -1,0 +1,343 @@
+{
+  "test_evaluated": false,
+  "config": {
+    "seed": 2026,
+    "epochs": 8,
+    "batch": 32,
+    "learning_rate": 0.0001,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "loss": "L1",
+    "weights": "IMAGENET1K_V1",
+    "resize": 224,
+    "augmentation": false,
+    "selection": "minimum validation MAE",
+    "test_evaluated": false,
+    "manifest_sha256": {
+      "P1_day_grouped": "c5403d8a58bcbdb2858aec9fb142a4022841cc95beb57b58ee75a5238bfbf608",
+      "P2_chronological": "f50ea8da70c9d8fc9cf6406107e4c847a4d6d256359676a40625c1e83e16de2b"
+    },
+    "torch": "2.7.1+cu118",
+    "torchvision": "0.22.1+cu118",
+    "gpu": "NVIDIA GeForce GTX 1050",
+    "python": "3.11.7"
+  },
+  "runs": [
+    {
+      "protocol": "P1_day_grouped",
+      "model": "E2_rgb",
+      "best_epoch": 4,
+      "best_validation_MAE": 0.10281649976968765,
+      "checkpoint_sha256": "4984ccbf10b5309f03b0477e6ef5dfbe8a2afd5433f4ed8e51e17bcd2fd49079",
+      "training_seconds": null,
+      "recovered_after_training": true,
+      "irradiance_mean": 0.36333186370236537,
+      "irradiance_std": 0.21016344247408067,
+      "validation_metrics": [
+        {
+          "protocol": "P1_day_grouped",
+          "model": "E2_rgb",
+          "split": "val",
+          "band": "all",
+          "n": 10376,
+          "MAE": 0.10281649976968765,
+          "RMSE": 0.17825260694531528,
+          "R2": 0.6385198831558228,
+          "bias": -0.07811414450407028
+        },
+        {
+          "protocol": "P1_day_grouped",
+          "model": "E2_rgb",
+          "split": "val",
+          "band": "low",
+          "n": 5834,
+          "MAE": 0.028013044968247414,
+          "RMSE": 0.05897470846608417,
+          "R2": -0.6534671783447266,
+          "bias": 0.008656210266053677
+        },
+        {
+          "protocol": "P1_day_grouped",
+          "model": "E2_rgb",
+          "split": "val",
+          "band": "mid",
+          "n": 2599,
+          "MAE": 0.1057918593287468,
+          "RMSE": 0.1385410591759903,
+          "R2": -0.8622791767120361,
+          "bias": -0.08960376679897308
+        },
+        {
+          "protocol": "P1_day_grouped",
+          "model": "E2_rgb",
+          "split": "val",
+          "band": "high",
+          "n": 1943,
+          "MAE": 0.32343941926956177,
+          "RMSE": 0.3654620638949684,
+          "R2": -10.735539436340332,
+          "bias": -0.3232797086238861
+        }
+      ],
+      "config": {
+        "seed": 2026,
+        "epochs": 8,
+        "batch": 32,
+        "learning_rate": 0.0001,
+        "optimizer": "AdamW",
+        "weight_decay": 0.0001,
+        "loss": "L1",
+        "weights": "IMAGENET1K_V1",
+        "resize": 224,
+        "augmentation": false,
+        "selection": "minimum validation MAE",
+        "test_evaluated": false,
+        "manifest_sha256": {
+          "P1_day_grouped": "c5403d8a58bcbdb2858aec9fb142a4022841cc95beb57b58ee75a5238bfbf608",
+          "P2_chronological": "f50ea8da70c9d8fc9cf6406107e4c847a4d6d256359676a40625c1e83e16de2b"
+        },
+        "torch": "2.7.1+cu118",
+        "torchvision": "0.22.1+cu118",
+        "gpu": "NVIDIA GeForce GTX 1050",
+        "python": "3.11.7"
+      }
+    },
+    {
+      "protocol": "P1_day_grouped",
+      "model": "E3_rgb_irradiance",
+      "best_epoch": 6,
+      "best_validation_MAE": 0.11341880261898041,
+      "checkpoint_sha256": "ecc38ed7a41d99e1a82e7bab12fec4f33329323a9b10d246b6184209e5545945",
+      "training_seconds": 2522.0009525999194,
+      "recovered_after_training": false,
+      "irradiance_mean": 0.36333186370236537,
+      "irradiance_std": 0.21016344247408067,
+      "validation_metrics": [
+        {
+          "protocol": "P1_day_grouped",
+          "model": "E3_rgb_irradiance",
+          "split": "val",
+          "band": "all",
+          "n": 10376,
+          "MAE": 0.11341880261898041,
+          "RMSE": 0.18968413711344648,
+          "R2": 0.5906690359115601,
+          "bias": -0.07248087972402573
+        },
+        {
+          "protocol": "P1_day_grouped",
+          "model": "E3_rgb_irradiance",
+          "split": "val",
+          "band": "low",
+          "n": 5834,
+          "MAE": 0.0389539897441864,
+          "RMSE": 0.05959435470258754,
+          "R2": -0.6883955001831055,
+          "bias": 0.02873820997774601
+        },
+        {
+          "protocol": "P1_day_grouped",
+          "model": "E3_rgb_irradiance",
+          "split": "val",
+          "band": "mid",
+          "n": 2599,
+          "MAE": 0.0965409204363823,
+          "RMSE": 0.12546895394124596,
+          "R2": -0.5274266004562378,
+          "bias": -0.08507025241851807
+        },
+        {
+          "protocol": "P1_day_grouped",
+          "model": "E3_rgb_irradiance",
+          "split": "val",
+          "band": "high",
+          "n": 1943,
+          "MAE": 0.3595811426639557,
+          "RMSE": 0.40052413575291274,
+          "R2": -13.09535026550293,
+          "bias": -0.3595587909221649
+        }
+      ],
+      "config": {
+        "seed": 2026,
+        "epochs": 8,
+        "batch": 32,
+        "learning_rate": 0.0001,
+        "optimizer": "AdamW",
+        "weight_decay": 0.0001,
+        "loss": "L1",
+        "weights": "IMAGENET1K_V1",
+        "resize": 224,
+        "augmentation": false,
+        "selection": "minimum validation MAE",
+        "test_evaluated": false,
+        "manifest_sha256": {
+          "P1_day_grouped": "c5403d8a58bcbdb2858aec9fb142a4022841cc95beb57b58ee75a5238bfbf608",
+          "P2_chronological": "f50ea8da70c9d8fc9cf6406107e4c847a4d6d256359676a40625c1e83e16de2b"
+        },
+        "torch": "2.7.1+cu118",
+        "torchvision": "0.22.1+cu118",
+        "gpu": "NVIDIA GeForce GTX 1050",
+        "python": "3.11.7"
+      }
+    },
+    {
+      "protocol": "P2_chronological",
+      "model": "E2_rgb",
+      "best_epoch": 3,
+      "best_validation_MAE": 0.044138919562101364,
+      "checkpoint_sha256": "fbcaf027bda40e020dacb9f0d2c6f49b7f590897475607db5645d5f09417ab43",
+      "training_seconds": 2691.248687000014,
+      "recovered_after_training": false,
+      "irradiance_mean": 0.3324384389632234,
+      "irradiance_std": 0.2130523080112393,
+      "validation_metrics": [
+        {
+          "protocol": "P2_chronological",
+          "model": "E2_rgb",
+          "split": "val",
+          "band": "all",
+          "n": 8225,
+          "MAE": 0.044138919562101364,
+          "RMSE": 0.08273126310848551,
+          "R2": -0.023456335067749023,
+          "bias": -0.0007430158439092338
+        },
+        {
+          "protocol": "P2_chronological",
+          "model": "E2_rgb",
+          "split": "val",
+          "band": "low",
+          "n": 7821,
+          "MAE": 0.030578607693314552,
+          "RMSE": 0.03841403252790724,
+          "R2": -0.35223329067230225,
+          "bias": 0.01505894586443901
+        },
+        {
+          "protocol": "P2_chronological",
+          "model": "E2_rgb",
+          "split": "val",
+          "band": "mid",
+          "n": 388,
+          "MAE": 0.291920930147171,
+          "RMSE": 0.3103456745105319,
+          "R2": -7.649646759033203,
+          "bias": -0.291920930147171
+        },
+        {
+          "protocol": "P2_chronological",
+          "model": "E2_rgb",
+          "split": "val",
+          "band": "high",
+          "n": 16,
+          "MAE": 0.6638741493225098,
+          "RMSE": 0.6793714424257735,
+          "R2": -21.584144592285156,
+          "bias": -0.6638741493225098
+        }
+      ],
+      "config": {
+        "seed": 2026,
+        "epochs": 8,
+        "batch": 32,
+        "learning_rate": 0.0001,
+        "optimizer": "AdamW",
+        "weight_decay": 0.0001,
+        "loss": "L1",
+        "weights": "IMAGENET1K_V1",
+        "resize": 224,
+        "augmentation": false,
+        "selection": "minimum validation MAE",
+        "test_evaluated": false,
+        "manifest_sha256": {
+          "P1_day_grouped": "c5403d8a58bcbdb2858aec9fb142a4022841cc95beb57b58ee75a5238bfbf608",
+          "P2_chronological": "f50ea8da70c9d8fc9cf6406107e4c847a4d6d256359676a40625c1e83e16de2b"
+        },
+        "torch": "2.7.1+cu118",
+        "torchvision": "0.22.1+cu118",
+        "gpu": "NVIDIA GeForce GTX 1050",
+        "python": "3.11.7"
+      }
+    },
+    {
+      "protocol": "P2_chronological",
+      "model": "E3_rgb_irradiance",
+      "best_epoch": 5,
+      "best_validation_MAE": 0.03872440755367279,
+      "checkpoint_sha256": "b81f0338a9599df600e990b9e84c63ac2e75bda35a21acd930025ebb9d6ae473",
+      "training_seconds": 2689.471741599962,
+      "recovered_after_training": false,
+      "irradiance_mean": 0.3324384389632234,
+      "irradiance_std": 0.2130523080112393,
+      "validation_metrics": [
+        {
+          "protocol": "P2_chronological",
+          "model": "E3_rgb_irradiance",
+          "split": "val",
+          "band": "all",
+          "n": 8225,
+          "MAE": 0.03872440755367279,
+          "RMSE": 0.08403463301475567,
+          "R2": -0.055957913398742676,
+          "bias": -0.021345192566514015
+        },
+        {
+          "protocol": "P2_chronological",
+          "model": "E3_rgb_irradiance",
+          "split": "val",
+          "band": "low",
+          "n": 7821,
+          "MAE": 0.024238847196102142,
+          "RMSE": 0.03612467635543508,
+          "R2": -0.19585835933685303,
+          "bias": -0.005961894989013672
+        },
+        {
+          "protocol": "P2_chronological",
+          "model": "E3_rgb_irradiance",
+          "split": "val",
+          "band": "mid",
+          "n": 388,
+          "MAE": 0.30451124906539917,
+          "RMSE": 0.3221735736120018,
+          "R2": -8.321520805358887,
+          "bias": -0.30451124906539917
+        },
+        {
+          "protocol": "P2_chronological",
+          "model": "E3_rgb_irradiance",
+          "split": "val",
+          "band": "high",
+          "n": 16,
+          "MAE": 0.6741169095039368,
+          "RMSE": 0.6893995226374502,
+          "R2": -22.25578498840332,
+          "bias": -0.6741169095039368
+        }
+      ],
+      "config": {
+        "seed": 2026,
+        "epochs": 8,
+        "batch": 32,
+        "learning_rate": 0.0001,
+        "optimizer": "AdamW",
+        "weight_decay": 0.0001,
+        "loss": "L1",
+        "weights": "IMAGENET1K_V1",
+        "resize": 224,
+        "augmentation": false,
+        "selection": "minimum validation MAE",
+        "test_evaluated": false,
+        "manifest_sha256": {
+          "P1_day_grouped": "c5403d8a58bcbdb2858aec9fb142a4022841cc95beb57b58ee75a5238bfbf608",
+          "P2_chronological": "f50ea8da70c9d8fc9cf6406107e4c847a4d6d256359676a40625c1e83e16de2b"
+        },
+        "torch": "2.7.1+cu118",
+        "torchvision": "0.22.1+cu118",
+        "gpu": "NVIDIA GeForce GTX 1050",
+        "python": "3.11.7"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "stage": "F1B_02",
+  "dataset_sha256": "60753bc6933b3f8f91c718ea80a83c6a38c5a833b6645a7d2b74626e4b20b65a",
+  "rows": 45754,
+  "eligible": 45754,
+  "excluded_pending_review": 0,
+  "irradiance_outside_01": 2,
+  "irradiance_outside_01_retained": 2,
+  "geometry_flags": 0,
+  "duplicate_flags": 0,
+  "recording_days": 15,
+  "adjacent_pairs": 45739,
+  "adjacent_dhash_le_4": 40000,
+  "median_gap_seconds": 5.0,
+  "label_policy": "Original numeric labels retained; physical units unconfirmed; positive I excursions <=1.01 provisionally retained",
+  "similarity_scope": "Adjacent same-day pairs only; threshold 4 exploratory; not a global duplicate or leakage guarantee",
+  "split_frozen": false,
+  "independent_reproduction": false
+}

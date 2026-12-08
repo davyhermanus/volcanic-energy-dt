@@ -1,0 +1,22 @@
+{
+  "seed": 2026,
+  "epochs": 8,
+  "batch": 32,
+  "learning_rate": 0.0001,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "loss": "L1",
+  "weights": "IMAGENET1K_V1",
+  "resize": 224,
+  "augmentation": false,
+  "selection": "minimum validation MAE",
+  "test_evaluated": false,
+  "manifest_sha256": {
+    "P1_day_grouped": "c5403d8a58bcbdb2858aec9fb142a4022841cc95beb57b58ee75a5238bfbf608",
+    "P2_chronological": "f50ea8da70c9d8fc9cf6406107e4c847a4d6d256359676a40625c1e83e16de2b"
+  },
+  "torch": "2.7.1+cu118",
+  "torchvision": "0.22.1+cu118",
+  "gpu": "NVIDIA GeForce GTX 1050",
+  "python": "3.11.7"
+}

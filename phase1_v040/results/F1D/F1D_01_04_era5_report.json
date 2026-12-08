@@ -1,0 +1,116 @@
+{
+  "stage": "F1D_01_04",
+  "dataset": "ERA5 hourly single levels",
+  "doi": "10.24381/cds.adbb2d47",
+  "year": 2025,
+  "area": [
+    1.75,
+    124.5,
+    1.0,
+    125.25
+  ],
+  "rows": 140160,
+  "timestamps": 8760,
+  "grid_points": 16,
+  "raw_units": {
+    "u10": "m s**-1",
+    "v10": "m s**-1",
+    "u100": "m s**-1",
+    "v100": "m s**-1",
+    "t2m": "K",
+    "d2m": "K",
+    "i10fg": "m s**-1",
+    "tp": "m",
+    "ssrd": "J m**-2"
+  },
+  "negative_rain_count": 0,
+  "negative_solar_count": 0,
+  "rh_clipped_count": 10,
+  "raw_manifest": [
+    {
+      "month": 1,
+      "rows": 11904,
+      "bytes": 456067,
+      "sha256": "cb1e5302ac01120da60b75cc64da2038193d705495904207209c8fe64424ae4b"
+    },
+    {
+      "month": 2,
+      "rows": 10752,
+      "bytes": 429382,
+      "sha256": "68029dd2b9f7add4b1cff07e6d4f1cedb740edcfbbc4aafb4728f8ef4952fb72"
+    },
+    {
+      "month": 3,
+      "rows": 11904,
+      "bytes": 456287,
+      "sha256": "aa37bebdd0270d03ac4e8fb93689f02c06575f3bef11f6dbaa6e5a1691c94137"
+    },
+    {
+      "month": 4,
+      "rows": 11520,
+      "bytes": 447538,
+      "sha256": "4c686a3f90a1af29e30f740dc1e611e78af7d882daa3e98dda37f010307ea113"
+    },
+    {
+      "month": 5,
+      "rows": 11904,
+      "bytes": 456153,
+      "sha256": "48665315ea50198a991efec9883ba8867887d9b47200e6fea2146f0ddda3b1fd"
+    },
+    {
+      "month": 6,
+      "rows": 11520,
+      "bytes": 448534,
+      "sha256": "06598edf74bb529715f1eefa8fbe21976331d701209e0d0695429e921c7eb23d"
+    },
+    {
+      "month": 7,
+      "rows": 11904,
+      "bytes": 450831,
+      "sha256": "27ea593e805a02ccef8a0d54faf9862a4f3357cf7cff7510cb0040b549f57c62"
+    },
+    {
+      "month": 8,
+      "rows": 11904,
+      "bytes": 456924,
+      "sha256": "e00f1441d846f2c77c3bca2e8c8421fa98f056c6fdf75595e9c17a5f7da8cb41"
+    },
+    {
+      "month": 9,
+      "rows": 11520,
+      "bytes": 446399,
+      "sha256": "25b41a34cf4f8d1ca44485e5fd799213a6c71ef37623e8602545b78cb51bb035"
+    },
+    {
+      "month": 10,
+      "rows": 11904,
+      "bytes": 453016,
+      "sha256": "b3c60f10b25418da05a41dcacaa9d16e5805f079948c68c80a70a5abda4c43bf"
+    },
+    {
+      "month": 11,
+      "rows": 11520,
+      "bytes": 444656,
+      "sha256": "9c3777f6f8eb798f6a71acc9a840a9c91c803dbc2ae291b04def132a7e69761d"
+    },
+    {
+      "month": 12,
+      "rows": 11904,
+      "bytes": 455412,
+      "sha256": "0bcb09c016d812de452ae3787c9e4b5045f53ac30083285116d26b5e01ed8653"
+    }
+  ],
+  "limitations": [
+    "Regional reanalysis, not local observations or operational clearance",
+    "UTC 2025; not verified eruption period",
+    "Hourly accumulated rain and radiation correspond to preceding hour",
+    "Sensitivity thresholds illustrative; no aircraft-specific certification",
+    "No direct alignment to other historical datasets"
+  ],
+  "output_sha256": {
+    "weather_statistics.csv": "107e611cbbbd8d1048a592c1f27352304f6a4d12959a40e897c41a4298c31ba0",
+    "weather_constraint_sensitivity.csv": "1b320675c81ac43d3746ec5e13c870aa863b34748ac5d99e54ac68da6aa31faa",
+    "era5_hourly_features.csv": "13f6c548134a4ae09e87df92ecabdccbe45b8a85d812761e7e5074e355e08722",
+    "raw_file_manifest.csv": "f4de7fe611bae15101d2fe81f05cabb33f2c485e7d46a457b8297ceda9993a1c"
+  }
+}

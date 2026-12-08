@@ -1,0 +1,9 @@
+protocol,model,threshold,TP,FP,TN,FN,recall,FPR,precision
+P1_day_grouped,E0_median,0.6,0,0,6005,2745,0.0,0.0,
+P1_day_grouped,E1_linear,0.6,0,0,6005,2745,0.0,0.0,
+P1_day_grouped,E2_rgb,0.6,1488,39,5966,1257,0.5420765027322404,0.00649458784346378,0.9744597249508841
+P1_day_grouped,E3_rgb_irradiance,0.6,2049,30,5975,696,0.746448087431694,0.004995836802664446,0.9855699855699855
+P2_chronological,E0_median,0.6,0,0,4183,5138,0.0,0.0,
+P2_chronological,E1_linear,0.6,0,0,4183,5138,0.0,0.0,
+P2_chronological,E2_rgb,0.6,125,0,4183,5013,0.024328532502919425,0.0,1.0
+P2_chronological,E3_rgb_irradiance,0.6,120,0,4183,5018,0.023355391202802646,0.0,1.0

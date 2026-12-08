@@ -1,0 +1,64 @@
+{
+  "stage": "F1B_03",
+  "split_frozen": false,
+  "dataset_sha256": "60753bc6933b3f8f91c718ea80a83c6a38c5a833b6645a7d2b74626e4b20b65a",
+  "protocols": {
+    "P1_day_grouped": {
+      "manifest_sha256": "c5403d8a58bcbdb2858aec9fb142a4022841cc95beb57b58ee75a5238bfbf608",
+      "day_overlap": 0,
+      "exact_hash_overlap": 0,
+      "dates": {
+        "test": [
+          "2017-06-16",
+          "2017-06-24",
+          "2017-06-29"
+        ],
+        "train": [
+          "2017-06-13",
+          "2017-06-14",
+          "2017-06-20",
+          "2017-06-21",
+          "2017-06-22",
+          "2017-06-25",
+          "2017-06-26",
+          "2017-06-28",
+          "2017-06-30"
+        ],
+        "val": [
+          "2017-06-15",
+          "2017-06-23",
+          "2017-06-27"
+        ]
+      }
+    },
+    "P2_chronological": {
+      "manifest_sha256": "f50ea8da70c9d8fc9cf6406107e4c847a4d6d256359676a40625c1e83e16de2b",
+      "day_overlap": 0,
+      "exact_hash_overlap": 0,
+      "dates": {
+        "test": [
+          "2017-06-27",
+          "2017-06-28",
+          "2017-06-29",
+          "2017-06-30"
+        ],
+        "train": [
+          "2017-06-13",
+          "2017-06-14",
+          "2017-06-15",
+          "2017-06-16",
+          "2017-06-20",
+          "2017-06-21",
+          "2017-06-22",
+          "2017-06-23"
+        ],
+        "val": [
+          "2017-06-24",
+          "2017-06-25",
+          "2017-06-26"
+        ]
+      }
+    }
+  },
+  "limitations": "Full dataset EDA previously inspected; global near-duplicate and session overlap not verified; candidate planning only."
+}

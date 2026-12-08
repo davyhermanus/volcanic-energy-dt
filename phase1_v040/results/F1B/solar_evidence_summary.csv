@@ -1,0 +1,3 @@
+protocol,model,source,evidence_type,unit,status,test_MAE,high_loss_bias,high_loss_recall
+P1_day_grouped,E2_rgb,DeepSolarEye,solar power loss estimate,original label scale,offline benchmark; not live or ash-specific,0.11337482929229736,-0.15998594462871552,0.5420765027322404
+P2_chronological,E3_rgb_irradiance,DeepSolarEye,solar power loss estimate,original label scale,offline benchmark; not live or ash-specific,0.13887833058834076,-0.21007102727890015,0.023355391202802646

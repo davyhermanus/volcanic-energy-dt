@@ -1,0 +1,7 @@
+v0.3.4 local build checks
+PASS Python compile and JavaScript syntax
+PASS inherited isolated API regression: twin, receipt, failure, retry, dedup, conflict, hash rejection, source unchanged, remote access blocked
+PASS new API: context 180/89/91, 90 weather/1 endurance, ranking, 216 analytics rows, 180 priorities, provenance, mock LLM contract, original DB hash unchanged
+PASS imageio-ffmpeg H.264 transcode on uploaded clip, 120 frames (not model inference)
+BLOCKED browser HTTP navigation: ERR_BLOCKED_BY_ADMINISTRATOR
+NOT RUN actual models, local Llama generation, Windows Streamlit runtime, smartphone, offline or LAN integration. Input domain confirmation is manual, not automatic OOD detection.

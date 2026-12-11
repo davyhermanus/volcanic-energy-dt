@@ -1,0 +1,5 @@
+# Copilot v0.3.4.8 evaluation
+
+23 logged requests, 22 unique questions. The question hashes were matched to the exact prompts; the repeated R10 request is retained but excluded from the 22 unique-case task scores. The first logged request per question is used for the per-case latency and acceptance summary. Task grades are manual screenshot-based annotations from the research session, not independently verified response transcripts; the log stores no full answers. R01–R10 are development regression cases, G01–G12 were diagnostic generalization cases for v0.3.4.8 and must not be reused as an independent test set after tuning v0.3.5.0. Expected intent labels are analyst-defined. LLM selection acceptance is not task correctness.
+
+The original JSONL is kept privately; this public copy removes wall-clock UTC timestamps and request UUIDs, retaining question hashes and sequential run IDs. Baseline v0.3.4.7 manual grades: 8 pass, 1 partial (R08), 1 fail (R06); original runtime logs for that version are not available here. No comparative LLM ablation or field validation is claimed.

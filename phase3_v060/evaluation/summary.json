@@ -1,0 +1,58 @@
+{
+  "all_requests": {
+    "n": 23,
+    "mean_latency_ms": 19675.652173913044,
+    "median_latency_ms": 11258.28,
+    "min_latency_ms": 4920.11,
+    "max_latency_ms": 88701.28,
+    "accepted": 10,
+    "fallback": 13,
+    "intent_correct": 15,
+    "manual_grade_counts": {
+      "PASS": 14,
+      "NOT_SCORED_REPEAT": 1,
+      "FAIL": 4,
+      "PARTIAL": 4
+    },
+    "fallback_reasons": {
+      "LLM_NONSTOP_FINISH": 3,
+      "LLM_INVALID_SELECTION": 10
+    }
+  },
+  "regression": {
+    "n": 10,
+    "mean_latency_ms": 24652.172,
+    "median_latency_ms": 10788.425,
+    "min_latency_ms": 5322.81,
+    "max_latency_ms": 88701.28,
+    "accepted": 7,
+    "fallback": 3,
+    "intent_correct": 10,
+    "manual_grade_counts": {
+      "PASS": 10
+    },
+    "fallback_reasons": {
+      "LLM_NONSTOP_FINISH": 2,
+      "LLM_INVALID_SELECTION": 1
+    }
+  },
+  "generalization": {
+    "n": 12,
+    "mean_latency_ms": 16535.455833333333,
+    "median_latency_ms": 11853.545,
+    "min_latency_ms": 4920.11,
+    "max_latency_ms": 51640.74,
+    "accepted": 3,
+    "fallback": 9,
+    "intent_correct": 4,
+    "manual_grade_counts": {
+      "FAIL": 4,
+      "PARTIAL": 4,
+      "PASS": 4
+    },
+    "fallback_reasons": {
+      "LLM_INVALID_SELECTION": 8,
+      "LLM_NONSTOP_FINISH": 1
+    }
+  }
+}

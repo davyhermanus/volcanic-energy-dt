@@ -1,0 +1,20 @@
+test_analytics (test_hybrid.TestHybrid.test_analytics) ... ok
+test_inspection (test_hybrid.TestHybrid.test_inspection) ... ok
+test_no_weather_dominance (test_hybrid.TestHybrid.test_no_weather_dominance) ... ok
+test_priority (test_hybrid.TestHybrid.test_priority) ... ok
+test_safety (test_hybrid.TestHybrid.test_safety) ... ok
+test_selection (test_hybrid.TestHybrid.test_selection) ... ok
+test_summary (test_hybrid.TestHybrid.test_summary) ... ok
+test_weather (test_hybrid.TestHybrid.test_weather) ... ok
+test_abstention (test_f5c_v0348.TestPatch.test_abstention) ... ok
+test_endpoint_mocked (test_f5c_v0348.TestPatch.test_endpoint_mocked) ... ok
+test_inspection_counts (test_f5c_v0348.TestPatch.test_inspection_counts) ... ok
+test_ten_routes (test_f5c_v0348.TestPatch.test_ten_routes) ... ok
+test_explicit_mode_preserved (test_f5c_routing.TestRouting.test_explicit_mode_preserved) ... ok
+test_routes (test_f5c_routing.TestRouting.test_routes) ... ok
+test_scope_fallback (test_f5c_routing.TestRouting.test_scope_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.137s
+
+OK

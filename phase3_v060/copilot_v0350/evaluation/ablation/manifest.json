@@ -1,0 +1,28 @@
+{
+  "version": "0.3.5.0",
+  "baseline_sha256": {
+    "server.py": "2c0a68a8d3f799612659ec4bf56ac8a14b9173567e2bf323e0efe189cf996797",
+    "hybrid.py": "19ec919e428786e512f321f776ebddb66c7d981fa4c1c79e42e096c7fdf070df",
+    "semantic_router.py": "e70e8e0e98330381ab3af505fab33d5e87ab7026d11d4870e293e888fcd0d0b1"
+  },
+  "question_register_sha256": "acacd930a0c734a2faf75d9faafd4c2ff55d2d147458f9456467f119cbb1c062",
+  "model": "meta-llama-3.1-8b-instruct",
+  "sim_min": 60,
+  "seed": 2026,
+  "archive_counts": {
+    "tracking": 1,
+    "solar": 1,
+    "segmentation": 2,
+    "detection": 2
+  },
+  "archive_snapshot_sha256": "ce4e4cb030c3d89386d37ff4086616b7da7589a205235cadab80a05889cca6c9",
+  "twin_sha256": "f8a6f9d869e9b21df10cf06fa667ee6b291440c174b937dad80fa260f27bd976",
+  "research_hashes": {
+    "F3_01_report.json": "083f9b3e8b4542175457f73d01c945a7efca2304ae06ce73a6ac50e6f3700480",
+    "F3_04_report.json": "24de3a08ee26dd3bf78e322be1bb13da4d3c623aad2f511f55ac832369112aa8",
+    "monte_carlo_summary.csv": "b9366e58928a311d8f74475107494456ec6ea52a7b6e01226783cacc0ca0dd1d",
+    "risk_priority_queue.csv": "5e2be788ead4c509fede8ec13cb56d8faa37f6e8520257a39539a345919455e7"
+  },
+  "measurement": "Direct endpoint invocation; backend latency; no HTTP/UI overhead",
+  "scope": "same existing guard/fallback; only semantic invocation removed; not optimized rules baseline"
+}

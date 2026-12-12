@@ -1,0 +1,77 @@
+{
+  "regression": {
+    "n": 10,
+    "mean_ms": 1887.231,
+    "median_ms": 2819.715,
+    "route_origins": {
+      "scope_guard": 4,
+      "semantic_llm": 6
+    },
+    "llm_invocations": 6,
+    "llm_selection_accepted": 6,
+    "task_grades": {
+      "PASS": 9,
+      "PARTIAL": 1
+    },
+    "normalized_rubric_score": 0.95
+  },
+  "diagnostic": {
+    "n": 12,
+    "mean_ms": 3249.6291666666666,
+    "median_ms": 3001.35,
+    "route_origins": {
+      "semantic_llm": 7,
+      "deterministic_fallback": 1,
+      "scope_guard": 4
+    },
+    "llm_invocations": 8,
+    "llm_selection_accepted": 7,
+    "task_grades": {
+      "PASS": 11,
+      "FAIL": 1
+    },
+    "normalized_rubric_score": 0.9166666666666666
+  },
+  "new_question_set": {
+    "n": 20,
+    "mean_ms": 3787.8305,
+    "median_ms": 3373.705,
+    "route_origins": {
+      "deterministic_fallback": 2,
+      "semantic_llm": 16,
+      "scope_guard": 2
+    },
+    "llm_invocations": 18,
+    "llm_selection_accepted": 16,
+    "task_grades": {
+      "PARTIAL": 10,
+      "PASS": 7,
+      "FAIL": 3
+    },
+    "normalized_rubric_score": 0.6
+  },
+  "regression_and_diagnostic": {
+    "n": 22,
+    "mean_ms": 2630.3572727272726,
+    "median_ms": 2848.535,
+    "route_origins": {
+      "scope_guard": 8,
+      "semantic_llm": 13,
+      "deterministic_fallback": 1
+    },
+    "llm_invocations": 14,
+    "llm_selection_accepted": 13,
+    "task_grades": {
+      "PASS": 20,
+      "PARTIAL": 1,
+      "FAIL": 1
+    },
+    "normalized_rubric_score": 0.9318181818181818
+  },
+  "total_logged_requests": 56,
+  "registered_unique_questions": 42,
+  "unregistered_unique_questions": 1,
+  "repeated_requests": 13,
+  "selection_rule": "First logged request for each registered question SHA-256; extra and repeated requests excluded.",
+  "manual_scoring_status": "AI-assisted screenshot grades, preliminary; I03 unresolved in screenshot run; do not retroactively substitute ablation grade."
+}

@@ -1,0 +1,202 @@
+[
+  {
+    "blind_id": "B01",
+    "id": "I17",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B02",
+    "id": "I19",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B03",
+    "id": "I01",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B04",
+    "id": "I16",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B05",
+    "id": "I20",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B06",
+    "id": "I02",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B07",
+    "id": "I08",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B08",
+    "id": "I03",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B09",
+    "id": "I18",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B10",
+    "id": "I03",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B11",
+    "id": "I13",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B12",
+    "id": "I14",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B13",
+    "id": "I19",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B14",
+    "id": "I11",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B15",
+    "id": "I14",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B16",
+    "id": "I08",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B17",
+    "id": "I20",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B18",
+    "id": "I05",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B19",
+    "id": "I10",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B20",
+    "id": "I09",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B21",
+    "id": "I12",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B22",
+    "id": "I06",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B23",
+    "id": "I02",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B24",
+    "id": "I17",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B25",
+    "id": "I09",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B26",
+    "id": "I12",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B27",
+    "id": "I07",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B28",
+    "id": "I18",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B29",
+    "id": "I15",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B30",
+    "id": "I06",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B31",
+    "id": "I05",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B32",
+    "id": "I13",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B33",
+    "id": "I07",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B34",
+    "id": "I11",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B35",
+    "id": "I16",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B36",
+    "id": "I01",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B37",
+    "id": "I15",
+    "arm": "deterministic_only"
+  },
+  {
+    "blind_id": "B38",
+    "id": "I04",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B39",
+    "id": "I10",
+    "arm": "hybrid"
+  },
+  {
+    "blind_id": "B40",
+    "id": "I04",
+    "arm": "deterministic_only"
+  }
+]

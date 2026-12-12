@@ -1,0 +1,17 @@
+# Copilot v0.3.5.0 — Phase III research checkpoint
+
+Development checkpoint; not a new repository release, not an operational or safety-certified deployment. Previous Phase III checkpoint: `8290572b0ad6025e154fe8f1f9339add98e0d13f` (Copilot v0.3.4.8). Preserve the previous software and evaluation directories unchanged. Repository release remains v0.5.0 / Zenodo 10.5281/zenodo.24988658 until a later integrated release is explicitly prepared.
+
+## Source and reproduction
+
+`F5C_v0350_patch/` contains the original incremental patch, not a standalone application. Three core source hashes (server.py, hybrid.py, semantic_router.py) match the local ablation manifest. The remaining two application patch files are retained byte-for-byte; run `verify_checkpoint.py` against the actual research project to verify all five before committing. To reproduce, use the corresponding v0.3.4.8 project environment and evidence dependencies, copy the patch folder to the project root and follow its README. Do not run the installer again on an already-patched project. `F5C_11_ablation/` contains the exact original paired experiment runner and frozen question register. Copy that folder to the research root for execution. Requires existing private evidence database, F4 twin, research inputs and local LM Studio model. No private database, media, weights or user secrets are included. The private snapshot is not available in this checkpoint; exact replay is conditional on access to the recorded inputs. The six recent archive counts are recorded in the ablation manifest, not a substitute for the original database.
+
+## Evaluation
+
+- Manual UI runs: 56 requests, 42 registered unique questions, one unregistered unique question and 13 repetitions. First request per registered question used; 9/10 regression and 11/12 diagnostic full passes; new-question set 7/20 full passes (preliminary screenshot assessment), with 10 partial and 3 failed. I03 percentage was cropped in the screenshot; retain the original grade rather than borrowing a different run's result.
+- Ablation: 20 paired questions, 40 full responses. Hybrid 8 pass, 9 partial, 3 fail; deterministic-only 5 pass, 6 partial, 9 fail. Normalized rubric scores 62.5% versus 40%. Mean backend latency 3487.12 ms versus 3.0875 ms. Hybrid 18 LLM invocations, baseline zero; no HTTP/UI overhead. Identical existing scope guard and evidence/response engine; deterministic baseline uses existing fallback rules, not optimized rules. Paired ordinal grades: hybrid better on 8, equal on 9, worse on 3. I03 is PASS in the automatic rerun with full table; do not equate with screenshot assessment. No independent human or blinded assessment; AI-assisted scores are provisional. No statistical significance, external benchmark, real-world flight or field performance claim.
+- Public logs remove request UUIDs and wall-clock timestamps; sequential IDs preserve linkage. Ablation answers, computed tables and notes are preserved. No raw private uploads or database copied. `source_sha256.json` identifies input originals retained privately.
+
+## Limitations
+
+Valid LLM labels may be semantically wrong; fixed response templates and single-intent routing limit completeness. Proposed v0.3.6.0 query planning is not implemented here. Manuscript Content Bank CB-25–34 remains internal, not published with this checkpoint. Further human score review and integrated validation are needed.

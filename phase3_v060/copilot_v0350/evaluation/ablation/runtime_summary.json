@@ -1,0 +1,18 @@
+{
+  "hybrid": {
+    "n": 20,
+    "mean_ms": 3487.12,
+    "median_ms": 3010.035,
+    "llm_invocations": 18,
+    "fallbacks": 2,
+    "scope_guards": 2
+  },
+  "deterministic_only": {
+    "n": 20,
+    "mean_ms": 3.0875,
+    "median_ms": 2.21,
+    "llm_invocations": 0,
+    "fallbacks": 0,
+    "scope_guards": 2
+  }
+}

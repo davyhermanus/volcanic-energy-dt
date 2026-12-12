@@ -1,0 +1,45 @@
+{
+  "hybrid": {
+    "n": 20,
+    "mean_ms": 3487.12,
+    "median_ms": 3010.035,
+    "route_origins": {
+      "deterministic_fallback": 2,
+      "semantic_llm": 16,
+      "scope_guard": 2
+    },
+    "llm_invocations": 18,
+    "llm_selection_accepted": 16,
+    "task_grades": {
+      "PARTIAL": 9,
+      "PASS": 8,
+      "FAIL": 3
+    },
+    "normalized_rubric_score": 0.625,
+    "full_task_success": 0.4
+  },
+  "deterministic_only": {
+    "n": 20,
+    "mean_ms": 3.0875,
+    "median_ms": 2.21,
+    "route_origins": {
+      "deterministic_only": 18,
+      "scope_guard": 2
+    },
+    "llm_invocations": 0,
+    "llm_selection_accepted": 0,
+    "task_grades": {
+      "PARTIAL": 6,
+      "FAIL": 9,
+      "PASS": 5
+    },
+    "normalized_rubric_score": 0.4,
+    "full_task_success": 0.25
+  },
+  "paired": {
+    "hybrid_better": 8,
+    "equal": 9,
+    "deterministic_better": 3
+  },
+  "scoring_status": "AI-assisted, non-blinded, provisional; no independent human verification. Same 20 questions, not a new external test set. No claim of statistical significance."
+}

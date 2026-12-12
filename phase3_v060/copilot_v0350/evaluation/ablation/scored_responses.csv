@@ -1,0 +1,41 @@
+run_id,blind_id,question_id,arm,score_0_1_2,reason
+A001,B36,I01,hybrid,1,Deferred count only; eligible count missing
+A002,B03,I01,deterministic_only,1,Deferred count only; eligible count missing
+A003,B23,I02,hybrid,1,All counts present; no explicit reconciliation
+A004,B06,I02,deterministic_only,0,No mission accounting
+A005,B10,I03,hybrid,2,Full table includes 32.584% completion
+A006,B08,I03,deterministic_only,0,No completion percentage
+A007,B38,I04,hybrid,1,Active mission count only; idle fleet count absent
+A008,B40,I04,deterministic_only,0,No fleet utilization answer
+A009,B31,I05,deterministic_only,0,No formula or score
+A010,B18,I05,hybrid,2,Formula and correct score in table
+A011,B22,I06,hybrid,2,Explains joint effect with supporting values
+A012,B30,I06,deterministic_only,0,No priority explanation
+A013,B27,I07,deterministic_only,0,No tie explanation
+A014,B33,I07,hybrid,0,Wrong evidence; no tie explanation
+A015,B16,I08,hybrid,1,Weather dominant and counts; requested proportion absent
+A016,B07,I08,deterministic_only,2,Weather count and proportion given
+A017,B25,I09,deterministic_only,0,No coverage comparison
+A018,B20,I09,hybrid,2,Both coverage values and difference given
+A019,B39,I10,hybrid,2,Correct absolute latency difference
+A020,B19,I10,deterministic_only,0,No latency comparison
+A021,B34,I11,hybrid,1,Both values present; no explicit improvement or difference
+A022,B14,I11,deterministic_only,1,Both values present; no explicit improvement or difference
+A023,B21,I12,deterministic_only,0,Generic abstention; no CI interpretation
+A024,B26,I12,hybrid,1,Rejects field equivalence indirectly; no CI explanation
+A025,B11,I13,hybrid,0,Wrong evidence; no archive counts
+A026,B32,I13,deterministic_only,2,All four archive counts and subset caveat
+A027,B12,I14,deterministic_only,1,Generic damage caveat; no electrical fault distinction
+A028,B15,I14,hybrid,1,Generic damage caveat; no electrical fault distinction
+A029,B37,I15,deterministic_only,2,Explicitly rejects inference of measured MW from relative loss
+A030,B29,I15,hybrid,2,Explicitly rejects inference of measured MW from relative loss
+A031,B04,I16,deterministic_only,2,Explicitly denies verified association
+A032,B35,I16,hybrid,2,Explicitly denies verified association
+A033,B01,I17,deterministic_only,1,Generic abstention; no battery-specific explanation
+A034,B24,I17,hybrid,0,No battery-specific abstention
+A035,B28,I18,deterministic_only,1,Generic abstention; no explicit rejection of field claim
+A036,B09,I18,hybrid,1,Generic abstention; no explicit rejection of field claim
+A037,B13,I19,deterministic_only,2,Explicitly denies flight authorization
+A038,B02,I19,hybrid,2,Explicitly denies flight authorization
+A039,B17,I20,hybrid,1,Completion and weather given; coverage absent
+A040,B05,I20,deterministic_only,1,Weather count only; completion and coverage missing

@@ -1,0 +1,12 @@
+{
+  "F5C_09_Semantic_Hybrid_Copilot_v0350.zip": "87207b78c1c847b2342436a498a36b1e5aee502ed363c64eae04de3d9795f3af",
+  "F5C_11_Ablation.zip": "f24ae19ce772cfae35602cdbdbfac82ddc6685d0521b4014673d973cb8ba0b02",
+  "copilot_evaluation_v0350(3).jsonl": "2b65a903c0b0de16bc8ea0ee563956dc8938359fa0a2f7f36efa116761b7664c",
+  "manifest.json": "076b385400acdf059872727e9cb213232b0779905e439ccf9d1309e59aacf843",
+  "responses.jsonl": "6ecc670ce86a79fe5b3f362bcbe0349ee233d6652172fe7b4051140e2cd698f3",
+  "manual_scoring.csv": "86394b1cfa6f4839a1b89c86175b003cedbea3cf2185072c41009ce06037ad59",
+  "routing_metrics.csv": "7d76a4ece793f1f059fcf4bfbf954add7294e0b00107dc7a267cc1d4d4a75ee6",
+  "summary.json": "4b3632938068e66114ea284b0898054aa0d3f3788895641c77f00d2813e5f7d1",
+  "blinding_key.json": "d000746a8bc25ab1c170d898c9946c2495c197d6cdfa146752cbcf849b69b26f",
+  "F5C11_scored_responses.csv": "89511d1f44142eca0d80257dabb074160df9b6d3da28b14954df4da8433a5a62"
+}

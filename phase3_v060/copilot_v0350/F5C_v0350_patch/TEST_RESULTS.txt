@@ -1,0 +1,20 @@
+test_all_labels (test_f5c_v0350.TestSemantic.test_all_labels) ... ok
+test_endpoint (test_f5c_v0350.TestSemantic.test_endpoint) ... ok
+test_explicit (test_f5c_v0350.TestSemantic.test_explicit) ... ok
+test_failures (test_f5c_v0350.TestSemantic.test_failures) ... ok
+test_guard (test_f5c_v0350.TestSemantic.test_guard) ... ok
+test_invalid (test_f5c_v0350.TestSemantic.test_invalid) ... ok
+test_unknown (test_f5c_v0350.TestSemantic.test_unknown) ... ok
+test_analytics (test_hybrid.TestHybrid.test_analytics) ... ok
+test_inspection (test_hybrid.TestHybrid.test_inspection) ... ok
+test_no_weather_dominance (test_hybrid.TestHybrid.test_no_weather_dominance) ... ok
+test_priority (test_hybrid.TestHybrid.test_priority) ... ok
+test_safety (test_hybrid.TestHybrid.test_safety) ... ok
+test_selection (test_hybrid.TestHybrid.test_selection) ... ok
+test_summary (test_hybrid.TestHybrid.test_summary) ... ok
+test_weather (test_hybrid.TestHybrid.test_weather) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.019s
+
+OK

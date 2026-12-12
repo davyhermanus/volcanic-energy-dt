@@ -1,0 +1,27 @@
+test_analytics (test_hybrid.TestHybrid.test_analytics) ... ok
+test_inspection (test_hybrid.TestHybrid.test_inspection) ... ok
+test_no_weather_dominance (test_hybrid.TestHybrid.test_no_weather_dominance) ... ok
+test_priority (test_hybrid.TestHybrid.test_priority) ... ok
+test_safety (test_hybrid.TestHybrid.test_safety) ... ok
+test_selection (test_hybrid.TestHybrid.test_selection) ... ok
+test_summary (test_hybrid.TestHybrid.test_summary) ... ok
+test_weather (test_hybrid.TestHybrid.test_weather) ... ok
+test_archive (test_f5c_v0360.TestPlanner.test_archive) ... ok
+test_endpoint_mocked (test_f5c_v0360.TestPlanner.test_endpoint_mocked) ... ok
+test_explicit (test_f5c_v0360.TestPlanner.test_explicit) ... ok
+test_fallback (test_f5c_v0360.TestPlanner.test_fallback) ... ok
+test_fleet (test_f5c_v0360.TestPlanner.test_fleet) ... ok
+test_guard (test_f5c_v0360.TestPlanner.test_guard) ... ok
+test_invalid (test_f5c_v0360.TestPlanner.test_invalid) ... ok
+test_multi_answer (test_f5c_v0360.TestPlanner.test_multi_answer) ... ok
+test_multi_plan (test_f5c_v0360.TestPlanner.test_multi_plan) ... ok
+test_no_analytics (test_f5c_v0360.TestPlanner.test_no_analytics) ... ok
+test_not_overguarded (test_f5c_v0360.TestPlanner.test_not_overguarded) ... ok
+test_priority (test_f5c_v0360.TestPlanner.test_priority) ... ok
+test_valid_operations (test_f5c_v0360.TestPlanner.test_valid_operations) ... ok
+test_zero_denominator (test_f5c_v0360.TestPlanner.test_zero_denominator) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.014s
+
+OK

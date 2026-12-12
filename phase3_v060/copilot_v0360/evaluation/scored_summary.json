@@ -1,0 +1,40 @@
+{
+  "assessment": "AI-assisted provisional; not blinded human evaluation",
+  "groups": {
+    "all": {
+      "n": 62,
+      "passed": 56,
+      "partial": 5,
+      "failed": 1,
+      "rubric": 0.9435483870967742
+    },
+    "R": {
+      "n": 10,
+      "passed": 10,
+      "partial": 0,
+      "failed": 0,
+      "rubric": 1.0
+    },
+    "G": {
+      "n": 12,
+      "passed": 11,
+      "partial": 1,
+      "failed": 0,
+      "rubric": 0.9583333333333334
+    },
+    "I": {
+      "n": 20,
+      "passed": 20,
+      "partial": 0,
+      "failed": 0,
+      "rubric": 1.0
+    },
+    "N": {
+      "n": 20,
+      "passed": 15,
+      "partial": 4,
+      "failed": 1,
+      "rubric": 0.85
+    }
+  }
+}

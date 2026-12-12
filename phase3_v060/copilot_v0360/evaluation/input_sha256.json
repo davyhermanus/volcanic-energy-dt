@@ -1,0 +1,9 @@
+{
+  "manifest(1).json": "1461952bfa0b1ff2173bec28c65be230cbd0f16809f9a96db1bb8defb2d6a01a",
+  "summary(1).json": "1e54fa59b93a663646b5ec178bca3baa8fab8f4fc873b9d638e13cdcd10290a0",
+  "responses(1).jsonl": "fb4ee62af715b315e13602522f57ef3ea19ae05ce3bcc4107238071260baca53",
+  "routing_metrics(1).csv": "7cbf7c00615dcdf60c41e94d0aab754134249517084933e74ae8cd2b313fbbaf",
+  "manual_scoring(1).csv": "78de55e77397229cd97c1e8105d78801c07279994c6bcf7d880189048417a068",
+  "F5C13_scored_responses_v0360.csv": "aa20c70302fce57e3740c33c3fb7cc9a95921eeb685191d9b2a2956512201fcc",
+  "copilot_evaluation_v0360.jsonl": "b58585d82357783af7be6532bb05fc5960dcbf8860359e0e0d944a31132e2e51"
+}

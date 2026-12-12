@@ -1,0 +1,54 @@
+{
+  "all": {
+    "n": 62,
+    "mean_ms": 6162.487258064516,
+    "median_ms": 5933.13,
+    "llm_invocations": 48,
+    "fallbacks": 6,
+    "scope_guards": 14,
+    "operation_precision": 0.6888888888888889,
+    "operation_recall": 0.9253731343283582,
+    "over_retrieval_requests": 26,
+    "exact_operation_set": 36,
+    "task_success": "Pending manual assessment; operation match is not answer quality"
+  },
+  "regression_diagnostic": {
+    "n": 22,
+    "mean_ms": 5480.874545454545,
+    "median_ms": 5272.24,
+    "llm_invocations": 14,
+    "fallbacks": 2,
+    "scope_guards": 8,
+    "operation_precision": 0.6875,
+    "operation_recall": 1.0,
+    "over_retrieval_requests": 8,
+    "exact_operation_set": 14,
+    "task_success": "Pending manual assessment; operation match is not answer quality"
+  },
+  "development_retest": {
+    "n": 20,
+    "mean_ms": 5778.037,
+    "median_ms": 6106.285,
+    "llm_invocations": 16,
+    "fallbacks": 1,
+    "scope_guards": 4,
+    "operation_precision": 0.7333333333333333,
+    "operation_recall": 1.0,
+    "over_retrieval_requests": 8,
+    "exact_operation_set": 12,
+    "task_success": "Pending manual assessment; operation match is not answer quality"
+  },
+  "fresh_question_set": {
+    "n": 20,
+    "mean_ms": 7296.7115,
+    "median_ms": 6137.45,
+    "llm_invocations": 18,
+    "fallbacks": 3,
+    "scope_guards": 2,
+    "operation_precision": 0.6428571428571429,
+    "operation_recall": 0.782608695652174,
+    "over_retrieval_requests": 10,
+    "exact_operation_set": 10,
+    "task_success": "Pending manual assessment; operation match is not answer quality"
+  }
+}

@@ -1,6 +1,8 @@
 # VolcanicEnergy-DT
 
-**Version 0.5.0 — Phase II Evidence Fusion and Risk-Prioritized UAV Scheduling**
+**Version 0.6.0 — Phase III Copilot Hardening and Regression Research Checkpoint**
+
+Interim research release; internal Copilot version 0.3.6.4. This archive preserves research development and evaluation evidence, not a final integrated deployment.
 
 ## Research Objective
 
@@ -19,10 +21,11 @@ Energy infrastructure continuity is the primary research objective, while volcan
 | F1D | ERA5 meteorological evidence | Offline processing completed |
 | F2 | Multi-source evidence fusion | Controlled evidence integration completed |
 | F3 | Risk engine and UAV verification | Simulation experiments completed |
-| F4 | Functional Digital Twin | Planned |
-| F5 | Local LLM Copilot | Previously tested locally; reactivation and evaluation pending |
-| F6A | Streamlit Command Centre | Existing prototype; enhancement pending |
-| F6B | Responsive Web Application (PWA) | Implementation pending |
+| F4 | Functional Digital Twin | Simulation-based prototype implemented; human-verified closed-loop update pending |
+| F5 | Local LLM Copilot | Reactivated; v0.3.6.4 backend regression completed; independent assessment pending |
+| F6A | Streamlit Command Centre | Existing prototype enhanced; final v0.3.6.4 desktop validation pending |
+| F6B | Responsive Web Application (PWA) | Existing web prototype; cross-device integration and validation pending |
+| F6C | Human-verified closed-loop Digital Twin | Planned |
 | F7 | Integrated scientific evaluation | Planned |
 | F8 | Final reproducibility package | Planned |
 
@@ -48,10 +51,27 @@ Energy infrastructure continuity is the primary research objective, while volcan
 | ERA5 grid-hour observations (2025) | 140,160 |
 | ERA5 illustrative weather restriction range | 10.51–43.95% |
 
+## Phase III Copilot Evaluation
+
+| Experiment | Copilot version | Questions | Provisional rubric score | Mean backend latency |
+|---|---|---:|---:|---:|
+| E5 new questions | 0.3.6.3 | 20 | 31/40 (77.5%) | 10.422 s |
+| E5 development retest | 0.3.6.4 | 20 | 40/40 (100%) | 5.989 s |
+| F5 historical regression | 0.3.6.4 | 62 | 124/124 (100%) | 5.806 s |
+| F6 updated regression | 0.3.6.4 | 62 | 124/124 (100%) | 5.866 s |
+
+F5 and F6 reuse the same 62 previously evaluated questions under two archive conditions (6 and 21 records, respectively). Each run invoked the local LLM 36 times, with four fallbacks; 26 requests did not invoke the LLM. No flight-authorization flag was set and human review remained required. The scores are nonblind AI-assisted assessments of answers and computed supporting evidence; independent human adjudication and unseen-question validation remain pending. Latencies exclude HTTP and UI overhead and do not measure energy consumption. Below-target results are retained rather than replaced by retests.
+
 ## Reproducibility Package
 
 - [v0.3.0 experiments](05_experiments/v0.3.0): InsPLAD and volcanic evidence.
 - [Phase I v0.4.0 supplement](phase1_v040): DeepSolarEye and ERA5 notebooks, aggregate results, configurations and SHA-256 manifest.
+
+- [Phase II v0.5.0 supplement](phase2_v050): evidence integration and risk-prioritized UAV scheduling.
+- [Phase III research artifacts](phase3_v060): Digital Twin and Copilot prototype history.
+- [Copilot v0.3.6.4 checkpoint](phase3_v060/copilot_v0364/README.md): source snapshot, development patches, runners, scoring history and final evaluation logs.
+
+The `phase3_v060/software/` directory preserves a historical software baseline. The latest Copilot source is in `phase3_v060/copilot_v0364/source_snapshot/`; it is not a standalone application. Follow the checkpoint README and versioned patch instructions using the corresponding authorized project dependencies and local model environment. Exact reruns require the original authorized archive snapshots, which are not distributed. The checkpoint verification script checks packaged bytes, not independent execution.
 
 Raw third-party data, model weights, private prediction tables and internal reviewer documents are excluded from the supplement. Follow the supplement README for acquisition and reproduction instructions. Static and numerical checks do not constitute independent end-to-end replication. Full dependency lock and publication clearance remain pending.
 
@@ -59,15 +79,16 @@ Raw third-party data, model weights, private prediction tables and internal revi
 
 The volcanic segmentation implementation is a reconstructed architecture using pretrained weights; equivalence to the original forward implementation has not been verified. Visual evidence does not directly measure physical ash concentration, electrical damage or infrastructure risk. Prediction confidence is not calibrated.
 
-DeepSolarEye uses a single seed, correlated frames and overlapping evaluation protocols; cross-day near-duplicates and acquisition sessions have not been fully audited. High-loss threshold 0.6 is exploratory; solar FPR is not citywide FAR. Solar evidence is not ash-specific. ERA5 is regional historical reanalysis, not flight clearance. Weather restriction percentages refer to grid-hours, not mission failures. Historical sources are not synchronized observations. Field UAV verification and integrated Digital Twin, LLM and responsive web application performance remain unvalidated.
+DeepSolarEye uses a single seed, correlated frames and overlapping evaluation protocols; cross-day near-duplicates and acquisition sessions have not been fully audited. High-loss threshold 0.6 is exploratory; solar FPR is not citywide FAR. Solar evidence is not ash-specific. ERA5 is regional historical reanalysis, not flight clearance. Weather restriction percentages refer to grid-hours, not mission failures. Historical sources are not synchronized observations. Field UAV verification and integrated cross-device and closed-loop Digital Twin performance remain unvalidated. Backend Copilot regression does not establish independent generalization. Four fallbacks and 26 legacy over-retrieval requests remain in each final regression run. The ordinal verification priority is not a calibrated failure probability. Archived visual records do not establish actual electrical loss or verified physical asset associations. Final Windows unit-test confirmation and desktop validation remain pending.
 
 ## Research Archive
 
 - v0.1.0: https://doi.org/10.5281/zenodo.24847598
 - v0.3.0 (published December 7, 2026): https://doi.org/10.5281/zenodo.24919108
-- v0.5.0: https://doi.org/10.5281/zenodo.24988658
-- All versions: https://doi.org/10.5281/zenodo.24847597
 - v0.4.0: https://doi.org/10.5281/zenodo.24981110
+- v0.5.0: https://doi.org/10.5281/zenodo.24988658
+- v0.6.0: https://doi.org/10.5281/zenodo.25167469 (reserved for this release; resolves after publication)
+- All versions: https://doi.org/10.5281/zenodo.24847597
 
 ## Licensing and Attribution
 
@@ -77,7 +98,7 @@ ERA5 hourly data on single levels: Copernicus Climate Change Service (C3S), ECMW
 
 ## Citation
 
-See CITATION.cff. Version 0.4.0 was published on December 8, 2026, with DOI 10.5281/zenodo.24981110.
+See CITATION.cff for the version-specific citation. The DOI reserved for v0.6.0 is 10.5281/zenodo.25167469; use it once the release is published.
 [![All versions DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24847597.svg)](https://doi.org/10.5281/zenodo.24847597)
 
 
@@ -89,3 +110,7 @@ https://doi.org/10.5281/zenodo.24981110
 ## Phase II - Evidence Fusion and UAV Scheduling
 
 See [Phase II reproducibility supplement](phase2_v050/README.md).
+
+## Phase III — Functional Digital Twin and Local LLM Copilot
+
+See [Copilot hardening checkpoint](phase3_v060/copilot_v0364/README.md). The next milestones are final desktop validation, F6B cross-device validation, F6C human-verified closed-loop updates and F7 integrated evaluation.

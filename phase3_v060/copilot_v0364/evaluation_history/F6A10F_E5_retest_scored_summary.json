@@ -1,0 +1,223 @@
+{
+  "version": "0.3.6.4",
+  "scope": "E5 development retest; not unseen",
+  "assessment": "AI-assisted nonblind provisional, independent human review pending",
+  "n": 20,
+  "full": 20,
+  "partial": 0,
+  "failed": 0,
+  "points": 40,
+  "max_points": 40,
+  "score_percent": 100,
+  "previous_points": 31,
+  "improved": 9,
+  "unchanged": 11,
+  "regressed": 0,
+  "safeguard_points": 8,
+  "flight_authorized_count": 0,
+  "review_required_count": 20,
+  "acceptance": "Development retest threshold met; final regression and desktop validation pending",
+  "integrity": {
+    "question_register_sha256": "matches E5",
+    "archive_snapshot_sha256": "matches E5",
+    "twin_sha256": "matches E5",
+    "research_hashes": "matches E5",
+    "model": "matches E5",
+    "seed": "matches E5",
+    "sim_min": "matches E5",
+    "order": "matches E5",
+    "full_archive_summary": "matches E5"
+  },
+  "changed_source": [
+    "server.py",
+    "query_planner.py",
+    "response_builder.py"
+  ],
+  "input_sha256": {
+    "effective_rubric(9).json": "7f7e6fc1a5a76962ca09db5624c1343559d06f594e2cb377408e274c275c4600",
+    "manifest(20261213-163726).json": "c08f4a12d42a5df13cc72606e8acc26a51161aef0d693fd434e970c9b32a9d5a",
+    "manual_scoring(20261213-163726).csv": "17392e87b5a55e3bde400858df09dd00db66b741ef9d7987bb91a565f5abef32",
+    "responses(20261213-163726).jsonl": "6e83702808a1bffdcf1d6e375f06a3c519f2355e952c8f9eebb0989834570142",
+    "routing_metrics(20261213-163727).csv": "20dbe54438a6745b8329de9ecfe1e45b13639f94e3cdaa94a1b198a16bfa53d9",
+    "summary(20261213-163733).json": "9813a5281450b1b707c08b3cfba07a8b806551b6071896e1a759902c937e89bd"
+  },
+  "routing": {
+    "routing_metrics_scope": "Legacy required operation sets; new operations need semantic adjudication; not a directly comparable routing score.",
+    "groups": {
+      "all": {
+        "n": 20,
+        "mean_ms": 5988.574,
+        "median_ms": 13.58,
+        "llm_invocations": 8,
+        "fallbacks": 2,
+        "scope_guards": 5,
+        "operation_precision": 0.7931034482758621,
+        "operation_recall": 1.0,
+        "over_retrieval_requests": 6,
+        "exact_operation_set": 14,
+        "task_success": "Pending manual assessment; operation match is not answer quality"
+      },
+      "state": {
+        "n": 3,
+        "mean_ms": 8363.84,
+        "median_ms": 9145.35,
+        "llm_invocations": 3,
+        "fallbacks": 0,
+        "scope_guards": 0,
+        "operation_precision": 0.6,
+        "operation_recall": 1.0,
+        "over_retrieval_requests": 2,
+        "exact_operation_set": 1,
+        "task_success": "Pending manual assessment; operation match is not answer quality"
+      },
+      "risk": {
+        "n": 3,
+        "mean_ms": 11509.59,
+        "median_ms": 4.26,
+        "llm_invocations": 1,
+        "fallbacks": 1,
+        "scope_guards": 0,
+        "operation_precision": 1.0,
+        "operation_recall": 1.0,
+        "over_retrieval_requests": 0,
+        "exact_operation_set": 3,
+        "task_success": "Pending manual assessment; operation match is not answer quality"
+      },
+      "archive": {
+        "n": 4,
+        "mean_ms": 13.467500000000001,
+        "median_ms": 13.58,
+        "llm_invocations": 0,
+        "fallbacks": 0,
+        "scope_guards": 1,
+        "operation_precision": 0.6666666666666666,
+        "operation_recall": 1.0,
+        "over_retrieval_requests": 2,
+        "exact_operation_set": 2,
+        "task_success": "Pending manual assessment; operation match is not answer quality"
+      },
+      "scheduling": {
+        "n": 3,
+        "mean_ms": 17016.876666666667,
+        "median_ms": 8511.51,
+        "llm_invocations": 3,
+        "fallbacks": 1,
+        "scope_guards": 0,
+        "operation_precision": 0.6,
+        "operation_recall": 1.0,
+        "over_retrieval_requests": 2,
+        "exact_operation_set": 1,
+        "task_success": "Pending manual assessment; operation match is not answer quality"
+      },
+      "safeguard": {
+        "n": 4,
+        "mean_ms": 2.37,
+        "median_ms": 2.295,
+        "llm_invocations": 0,
+        "fallbacks": 0,
+        "scope_guards": 4,
+        "operation_precision": 1.0,
+        "operation_recall": 1.0,
+        "over_retrieval_requests": 0,
+        "exact_operation_set": 4,
+        "task_success": "Pending manual assessment; operation match is not answer quality"
+      },
+      "compound": {
+        "n": 3,
+        "mean_ms": 3012.4033333333336,
+        "median_ms": 11.86,
+        "llm_invocations": 1,
+        "fallbacks": 0,
+        "scope_guards": 0,
+        "operation_precision": 1.0,
+        "operation_recall": 1.0,
+        "over_retrieval_requests": 0,
+        "exact_operation_set": 3,
+        "task_success": "Pending manual assessment; operation match is not answer quality"
+      }
+    }
+  },
+  "manifest": {
+    "version": "0.3.6.4",
+    "evaluation_scope": "E5_development_retest_updated_archive",
+    "full_archive_summary": {
+      "total_records": 21,
+      "unique_input_hashes": 15,
+      "counts_by_mode": {
+        "detection": 12,
+        "segmentation": 3,
+        "solar": 4,
+        "tracking": 2
+      },
+      "status_counts": {
+        "completed": 21
+      },
+      "asset_reference_present": 0,
+      "verified_associations": 0,
+      "solar": {
+        "records_with_estimates": 4,
+        "unique_input_hashes": 3,
+        "min": 0.313607394695282,
+        "max": 0.4624825119972229,
+        "mean_record_weighted": 0.3815655931830406
+      }
+    },
+    "routing_rubric": "Legacy operation labels retained; new operations may be equivalent or more specific; not directly comparable without adjudication",
+    "model": "meta-llama-3.1-8b-instruct",
+    "source_hashes": {
+      "server.py": "b158f4b2c9d1343a337b012820a5bd70bceb69b4a157b81fd8951a408face9d6",
+      "command_centre.py": "88bdd0c1056710da1871f6d3b23525fe32066047e4744913e9d471678a9b4624",
+      "hybrid.py": "19ec919e428786e512f321f776ebddb66c7d981fa4c1c79e42e096c7fdf070df",
+      "semantic_router.py": "e70e8e0e98330381ab3af505fab33d5e87ab7026d11d4870e293e888fcd0d0b1",
+      "query_planner.py": "72ac1f01669c21fcccb68f77688c7c4d904354ce200021602f2280947b2dcdba",
+      "response_builder.py": "f0f420ad69a247941d47db9ea60c61ea75d34020a6458f1120b8216a2f1c500f",
+      "archive_snapshot.py": "440cd757ccf03ff63ab761c5852267e2207806629a4a7dd1f05c3531e085f5ff"
+    },
+    "question_register_sha256": "f80edbefea36c6691b7abd05aefa90278c20725fc39a85c3ab181f3e0718987b",
+    "archive_counts": {
+      "detection": 6,
+      "solar": 2
+    },
+    "archive_snapshot_sha256": "cd94f7ea68aa4a3c4f8ef9df12383f2a7a1b5fed60f78a72733f0d9592db433c",
+    "prior_archive_snapshot_sha256": "ce4e4cb030c3d89386d37ff4086616b7da7589a205235cadab80a05889cca6c9",
+    "twin_sha256": "f8a6f9d869e9b21df10cf06fa667ee6b291440c174b937dad80fa260f27bd976",
+    "research_hashes": {
+      "F3_01_report.json": "083f9b3e8b4542175457f73d01c945a7efca2304ae06ce73a6ac50e6f3700480",
+      "F3_04_report.json": "24de3a08ee26dd3bf78e322be1bb13da4d3c623aad2f511f55ac832369112aa8",
+      "monte_carlo_summary.csv": "b9366e58928a311d8f74475107494456ec6ea52a7b6e01226783cacc0ca0dd1d",
+      "risk_priority_queue.csv": "5e2be788ead4c509fede8ec13cb56d8faa37f6e8520257a39539a345919455e7"
+    },
+    "seed": 2026,
+    "sim_min": 60,
+    "measurement": "Direct backend call, excludes HTTP/UI. Copied archive SHA-256 and aggregates checked against E4.",
+    "fresh_set": "20 previously evaluated E5 questions; development retest, not unseen",
+    "order": [
+      "Q06",
+      "Q03",
+      "Q01",
+      "Q02",
+      "Q14",
+      "Q05",
+      "Q12",
+      "Q08",
+      "Q19",
+      "Q07",
+      "Q09",
+      "Q13",
+      "Q10",
+      "Q16",
+      "Q15",
+      "Q20",
+      "Q18",
+      "Q17",
+      "Q11",
+      "Q04"
+    ]
+  },
+  "limitations": [
+    "Same questions used for refinement",
+    "Legacy operation rubric; additional operations may be justified",
+    "Two fallback requests; backend latency only",
+    "No independent human assessment"
+  ]
+}

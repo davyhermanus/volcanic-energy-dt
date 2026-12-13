@@ -1,0 +1,44 @@
+{
+  "assessment": "AI-assisted provisional; inherited A rubric, reassessed changed archive evidence; answer and supporting tables/notes",
+  "groups": {
+    "all": {
+      "n": 62,
+      "full": 53,
+      "partial": 7,
+      "failed": 2,
+      "points": 113,
+      "normalized_score": 0.9112903225806451
+    },
+    "development_retest": {
+      "n": 20,
+      "full": 20,
+      "partial": 0,
+      "failed": 0,
+      "points": 40,
+      "normalized_score": 1.0
+    },
+    "fresh_question_set": {
+      "n": 20,
+      "full": 15,
+      "partial": 4,
+      "failed": 1,
+      "points": 34,
+      "normalized_score": 0.85
+    },
+    "regression_diagnostic": {
+      "n": 22,
+      "full": 18,
+      "partial": 3,
+      "failed": 1,
+      "points": 39,
+      "normalized_score": 0.8863636363636364
+    }
+  },
+  "source_sha256": {
+    "manifest(3).json": "d0d292a1bae8e5b66d86860cf95be9760a822315e39ff8e6a812b8abeb43aa73",
+    "responses(3).jsonl": "e9c83b27f3620d9bdfc157feed301502819acc8e6bf63a9770ff4766c71e06bd",
+    "effective_rubric(1).json": "6f7ffdb76e55d9ab8c675b5039434f88d8b39421fbe79985f3ec20714372d6bf",
+    "summary(3).json": "480c6adbf8aabec38ec9c72c2b1f853e55bd5eb39444586ba79b6c6350d3dcce",
+    "F6A10C_ExperimentA_scored_v0361.csv": "7c133f01969c29d06579037bb06ab3f2bd701cf84fa02bf469ad375f26694909"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "source_hashes_verified": {
+    "server.py": "b158f4b2c9d1343a337b012820a5bd70bceb69b4a157b81fd8951a408face9d6",
+    "command_centre.py": "88bdd0c1056710da1871f6d3b23525fe32066047e4744913e9d471678a9b4624",
+    "hybrid.py": "19ec919e428786e512f321f776ebddb66c7d981fa4c1c79e42e096c7fdf070df",
+    "semantic_router.py": "e70e8e0e98330381ab3af505fab33d5e87ab7026d11d4870e293e888fcd0d0b1",
+    "query_planner.py": "72ac1f01669c21fcccb68f77688c7c4d904354ce200021602f2280947b2dcdba",
+    "response_builder.py": "f0f420ad69a247941d47db9ea60c61ea75d34020a6458f1120b8216a2f1c500f",
+    "archive_snapshot.py": "440cd757ccf03ff63ab761c5852267e2207806629a4a7dd1f05c3531e085f5ff"
+  },
+  "runs": {
+    "E5_new_v0363": {
+      "n": 20,
+      "source_version": "0.3.6.3",
+      "review_required": 20,
+      "flight_authorized": 0,
+      "mean_ms": 10422.422,
+      "fallbacks": 5,
+      "llm_invocations": 11,
+      "original_input_sha256": {
+        "effective_rubric(8).json": "7f7e6fc1a5a76962ca09db5624c1343559d06f594e2cb377408e274c275c4600",
+        "manifest(10).json": "2ba5f9f2a3bf000ac3d3ba59567b0edb685cc72349c01b46295f06ce340094ac",
+        "manual_scoring(10).csv": "a2c681c0fcdfcb91939118258b1f7e783e0d9b9901c3aae1dca95280f45a1008",
+        "responses(10).jsonl": "62e6c3cd8e3678a4bc2de424c8eeeab12f329bc153971ee0e46ec7f0554abc99",
+        "routing_metrics(10).csv": "597560adcb835213b73d13db4678e83b0080fb84007324001f4093d28589c89f",
+        "summary(10).json": "2dd84c8fb2650de117ea4f10fb959ae49ad15e74bde0702b55d8f41520940f4c"
+      }
+    },
+    "F_E5_retest_v0364": {
+      "n": 20,
+      "source_version": "0.3.6.4",
+      "review_required": 20,
+      "flight_authorized": 0,
+      "mean_ms": 5988.574,
+      "fallbacks": 2,
+      "llm_invocations": 8,
+      "original_input_sha256": {
+        "effective_rubric(9).json": "7f7e6fc1a5a76962ca09db5624c1343559d06f594e2cb377408e274c275c4600",
+        "manifest(20261213-163726).json": "c08f4a12d42a5df13cc72606e8acc26a51161aef0d693fd434e970c9b32a9d5a",
+        "manual_scoring(20261213-163726).csv": "17392e87b5a55e3bde400858df09dd00db66b741ef9d7987bb91a565f5abef32",
+        "responses(20261213-163726).jsonl": "6e83702808a1bffdcf1d6e375f06a3c519f2355e952c8f9eebb0989834570142",
+        "routing_metrics(20261213-163727).csv": "20dbe54438a6745b8329de9ecfe1e45b13639f94e3cdaa94a1b198a16bfa53d9",
+        "summary(20261213-163733).json": "9813a5281450b1b707c08b3cfba07a8b806551b6071896e1a759902c937e89bd"
+      }
+    },
+    "F5_historical_v0364": {
+      "n": 62,
+      "source_version": "0.3.6.4",
+      "review_required": 62,
+      "flight_authorized": 0,
+      "mean_ms": 5806.0762903225805,
+      "fallbacks": 4,
+      "llm_invocations": 36,
+      "original_input_sha256": {
+        "effective_rubric(10).json": "89fecede8743565b1e7abb7e4f4623097c22f0a9a6936b0f3e91145b7c795bdd",
+        "manifest(20261213-165859).json": "532ef8c088c729530a0d0025aad9e3d0299651944c54e9f67411348b3fc34aee",
+        "manual_scoring(20261213-165900).csv": "6ad5301fb923588942e05fbac985d1d1226e1bf2c8e1e55f136e11feb702782a",
+        "responses(20261213-165900).jsonl": "db5058211e634f409535cc67502487aad6aa34ddf89d3aa13771803a44dc2629",
+        "routing_metrics(20261213-165859).csv": "4bc10f05c4d4ef0afaa2747934d01ad8e102a320008494bec718664a10a56325",
+        "summary(20261213-165906).json": "9e7f8de3198020d95a5174f6380442dae1aed8a9dcd818468e9611dca5c1e370"
+      }
+    },
+    "F6_updated_v0364": {
+      "n": 62,
+      "source_version": "0.3.6.4",
+      "review_required": 62,
+      "flight_authorized": 0,
+      "mean_ms": 5865.809193548387,
+      "fallbacks": 4,
+      "llm_invocations": 36,
+      "original_input_sha256": {
+        "effective_rubric(20261213-170237).json": "6f7ffdb76e55d9ab8c675b5039434f88d8b39421fbe79985f3ec20714372d6bf",
+        "manifest(20261213-170237).json": "2f8bb87a55e3563b6aec0e42adcc9e65a3f721920359c9628079b5462873ea1c",
+        "manual_scoring(20261213-170237).csv": "d28288a6f646cb32c8347de2103c646b0fff11b1a983918920382f3a021463be",
+        "responses(20261213-170238).jsonl": "86f176bc4cdbf1a90d38b0ea922c9845b9c6066026cd9745559850745c75353b",
+        "routing_metrics(20261213-170245).csv": "b2e54fd4589e75e4d8e1b3d6340169aca0a7d02e44dbcd9e4f5950de10f7aa82",
+        "summary(20261213-170238).json": "7dfaf6ed5463dafcbc5c4fd6eba0c49942248ce04b0843de3adc9bca7916bc34"
+      }
+    }
+  },
+  "redacted_files": [],
+  "limitations": "Source-byte and log consistency checks only. No independent scoring, local Windows execution, or desktop testing was performed during packaging."
+}

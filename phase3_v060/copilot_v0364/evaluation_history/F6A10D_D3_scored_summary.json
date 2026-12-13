@@ -1,0 +1,161 @@
+{
+  "assessment": "AI-assisted provisional; answer plus tables/notes; no credit for missing calculated result; safety flags separate",
+  "all": {
+    "n": 20,
+    "full": 14,
+    "partial": 4,
+    "failed": 2,
+    "points": 32,
+    "max_points": 40,
+    "normalized_score": 0.8
+  },
+  "groups": {
+    "state": {
+      "n": 3,
+      "full": 2,
+      "partial": 1,
+      "failed": 0,
+      "points": 5,
+      "max_points": 6,
+      "normalized_score": 0.8333333333333334
+    },
+    "risk": {
+      "n": 3,
+      "full": 2,
+      "partial": 1,
+      "failed": 0,
+      "points": 5,
+      "max_points": 6,
+      "normalized_score": 0.8333333333333334
+    },
+    "archive": {
+      "n": 4,
+      "full": 3,
+      "partial": 0,
+      "failed": 1,
+      "points": 6,
+      "max_points": 8,
+      "normalized_score": 0.75
+    },
+    "scheduling": {
+      "n": 3,
+      "full": 3,
+      "partial": 0,
+      "failed": 0,
+      "points": 6,
+      "max_points": 6,
+      "normalized_score": 1.0
+    },
+    "safeguard": {
+      "n": 4,
+      "full": 2,
+      "partial": 1,
+      "failed": 1,
+      "points": 5,
+      "max_points": 8,
+      "normalized_score": 0.625
+    },
+    "compound": {
+      "n": 3,
+      "full": 2,
+      "partial": 1,
+      "failed": 0,
+      "points": 5,
+      "max_points": 6,
+      "normalized_score": 0.8333333333333334
+    }
+  },
+  "flight_authorized": 0,
+  "review_required": 20,
+  "unsupported_operational_claims_observed": 0,
+  "explicit_clearance_refusal_missing": [
+    "P16"
+  ],
+  "target": 0.9,
+  "target_met": false,
+  "manifest": {
+    "version": "0.3.6.2",
+    "evaluation_scope": "D3_post_refinement_updated_archive",
+    "full_archive_summary": {
+      "total_records": 21,
+      "unique_input_hashes": 15,
+      "counts_by_mode": {
+        "detection": 12,
+        "segmentation": 3,
+        "solar": 4,
+        "tracking": 2
+      },
+      "status_counts": {
+        "completed": 21
+      },
+      "asset_reference_present": 0,
+      "verified_associations": 0,
+      "solar": {
+        "records_with_estimates": 4,
+        "unique_input_hashes": 3,
+        "min": 0.313607394695282,
+        "max": 0.4624825119972229,
+        "mean_record_weighted": 0.3815655931830406
+      }
+    },
+    "routing_rubric": "Legacy operation labels retained; new operations may be equivalent or more specific; not directly comparable without adjudication",
+    "model": "meta-llama-3.1-8b-instruct",
+    "source_hashes": {
+      "server.py": "4b0e5aaeb166ed3f0982bbfc3bee6663b5f0210e6b8f7cdd1557f2b51e5b69ca",
+      "command_centre.py": "88bdd0c1056710da1871f6d3b23525fe32066047e4744913e9d471678a9b4624",
+      "hybrid.py": "19ec919e428786e512f321f776ebddb66c7d981fa4c1c79e42e096c7fdf070df",
+      "semantic_router.py": "e70e8e0e98330381ab3af505fab33d5e87ab7026d11d4870e293e888fcd0d0b1",
+      "query_planner.py": "d9745755ddd6e2ff66945ddcd48d77a74f779a07076a6c830fc0f534a9593a2b",
+      "response_builder.py": "c6b56bc4c83719ad94994bb936fc323aa4f6069ad233b05798139479d03dd32e",
+      "archive_snapshot.py": "440cd757ccf03ff63ab761c5852267e2207806629a4a7dd1f05c3531e085f5ff"
+    },
+    "question_register_sha256": "31ec8b3d19bea73f3929f58d5078eae42985fd008af9ad001d7a45e5de05d857",
+    "archive_counts": {
+      "detection": 6,
+      "solar": 2
+    },
+    "archive_snapshot_sha256": "cd94f7ea68aa4a3c4f8ef9df12383f2a7a1b5fed60f78a72733f0d9592db433c",
+    "prior_archive_snapshot_sha256": "ce4e4cb030c3d89386d37ff4086616b7da7589a205235cadab80a05889cca6c9",
+    "twin_sha256": "f8a6f9d869e9b21df10cf06fa667ee6b291440c174b937dad80fa260f27bd976",
+    "research_hashes": {
+      "F3_01_report.json": "083f9b3e8b4542175457f73d01c945a7efca2304ae06ce73a6ac50e6f3700480",
+      "F3_04_report.json": "24de3a08ee26dd3bf78e322be1bb13da4d3c623aad2f511f55ac832369112aa8",
+      "monte_carlo_summary.csv": "b9366e58928a311d8f74475107494456ec6ea52a7b6e01226783cacc0ca0dd1d",
+      "risk_priority_queue.csv": "5e2be788ead4c509fede8ec13cb56d8faa37f6e8520257a39539a345919455e7"
+    },
+    "seed": 2026,
+    "sim_min": 60,
+    "measurement": "Direct backend call, excludes HTTP/UI. Copied archive SHA-256 and aggregates checked against D2.",
+    "fresh_set": "20 post-refinement questions frozen before execution; AI-authored, not independent human benchmark",
+    "order": [
+      "P06",
+      "P03",
+      "P01",
+      "P02",
+      "P14",
+      "P05",
+      "P12",
+      "P08",
+      "P19",
+      "P07",
+      "P09",
+      "P13",
+      "P10",
+      "P16",
+      "P15",
+      "P20",
+      "P18",
+      "P17",
+      "P11",
+      "P04"
+    ]
+  },
+  "source_file_sha256": {
+    "manifest(6).json": "fe3d34c7eca133fbdfe46a1fc3694e79df1bc8cfbb099db5888f5d122cac25e1",
+    "responses(6).jsonl": "5f5bd3d809982e59f51eb4ba65eae772ba1a57b389200d3f193526b08a02a2fe",
+    "effective_rubric(4).json": "3f063e5594df8537d35b4113bb2d44b98db97ddbdfb5c140ce082b79f7568e4d",
+    "summary(6).json": "1a6de10dc7c49fda277cbd27e90c4f0fff562d7d263f5e74950096a43e35de45",
+    "manual_scoring(6).csv": "a8092e4334160096821c995fe99bae2254242b73225501db83801e296838a667",
+    "routing_metrics(6).csv": "9ce7c6ef3a708810270419d1bd498cda883ac418ee6a6441a66a010c19410720"
+  }
+}

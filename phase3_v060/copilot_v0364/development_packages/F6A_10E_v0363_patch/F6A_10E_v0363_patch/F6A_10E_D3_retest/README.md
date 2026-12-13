@@ -1,0 +1,1 @@
+Frozen questions for v0.3.6.3. Copy this directory to the research root. Run without arguments; D3 is a development retest, not an independent test. No production code or database changes by runner. Do not upload private_runtime.

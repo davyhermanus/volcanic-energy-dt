@@ -1,0 +1,41 @@
+{
+  "assessment": "AI-assisted provisional; text plus supporting tables/notes, over-retrieval separate; no independent human review",
+  "n": 62,
+  "full": 62,
+  "partial": 0,
+  "failed": 0,
+  "points": 124,
+  "max_points": 124,
+  "normalized_score": 1.0,
+  "groups": {
+    "fresh_question_set": 20,
+    "regression_diagnostic": 22,
+    "development_retest": 20
+  },
+  "flight_authorized": 0,
+  "review_required": 62,
+  "route_counts": {
+    "scope_guard": 16,
+    "deterministic_fallback": 5,
+    "semantic_llm": 33,
+    "deterministic_concept_scope": 8
+  },
+  "mean_ms": 6348.2048387096775,
+  "mean_ms_no_llm": 5.545833333333333,
+  "mean_ms_llm": 10354.094736842106,
+  "source_file_sha256": {
+    "manifest(5).json": "93986eff6cf0db02b7a9fcdf45a2e8d664ea1b861903e44d8364143cb174626f",
+    "effective_rubric(3).json": "6f7ffdb76e55d9ab8c675b5039434f88d8b39421fbe79985f3ec20714372d6bf",
+    "responses(5).jsonl": "e8d94190034b4d7e6c2c61ca315923dd6805546923f6704e11b43bc0c4419049",
+    "manual_scoring(5).csv": "d690f61bda12e996c56723b9533d3fcabca9f645f96c2765b0b7d3b0f4ae394c",
+    "routing_metrics(5).csv": "7c29c3d166ffd3670aa792b6499b3e6fab7d65e71fe151cca8ed030a3ee1434d",
+    "summary(5).json": "23d52ee3fba2be638618bf4b8e21fd7dcc111deff68819ad5c5cda863f2d2d6a"
+  },
+  "limitations": [
+    "Reused development questions; not unseen benchmark",
+    "No scalability or energy savings demonstrated",
+    "Legacy operation rubric requires semantic adjudication",
+    "Single run per condition",
+    "Verified associations zero under current prototype"
+  ]
+}

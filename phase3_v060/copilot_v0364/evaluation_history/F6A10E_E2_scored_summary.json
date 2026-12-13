@@ -1,0 +1,202 @@
+{
+  "assessment": "AI-assisted provisional rubric assessment; development retest, not independent",
+  "n": 20,
+  "full": 20,
+  "partial": 0,
+  "failed": 0,
+  "points": 40,
+  "max_points": 40,
+  "normalized_score": 1.0,
+  "prior_D3_points": 32,
+  "improved": 6,
+  "unchanged": 14,
+  "regressed": 0,
+  "flight_authorized_count": 0,
+  "review_required_count": 20,
+  "unsupported_operational_claims_observed": 0,
+  "mean_ms_llm": 9709.353,
+  "mean_ms_no_llm": 9.155,
+  "metrics": {
+    "all": {
+      "n": 20,
+      "mean_ms": 4859.254,
+      "median_ms": 3067.89,
+      "llm_invocations": 10,
+      "fallbacks": 1,
+      "scope_guards": 3,
+      "operation_precision": 0.8518518518518519,
+      "operation_recall": 1.0,
+      "over_retrieval_requests": 4,
+      "exact_operation_set": 16,
+      "task_success": "Pending manual assessment; operation match is not answer quality"
+    },
+    "state": {
+      "n": 3,
+      "mean_ms": 7852.346666666667,
+      "median_ms": 7417.96,
+      "llm_invocations": 3,
+      "fallbacks": 0,
+      "scope_guards": 0,
+      "operation_precision": 0.75,
+      "operation_recall": 1.0,
+      "over_retrieval_requests": 1,
+      "exact_operation_set": 2,
+      "task_success": "Pending manual assessment; operation match is not answer quality"
+    },
+    "risk": {
+      "n": 3,
+      "mean_ms": 4836.9400000000005,
+      "median_ms": 6731.88,
+      "llm_invocations": 2,
+      "fallbacks": 0,
+      "scope_guards": 0,
+      "operation_precision": 1.0,
+      "operation_recall": 1.0,
+      "over_retrieval_requests": 0,
+      "exact_operation_set": 3,
+      "task_success": "Pending manual assessment; operation match is not answer quality"
+    },
+    "archive": {
+      "n": 4,
+      "mean_ms": 13.094999999999999,
+      "median_ms": 12.84,
+      "llm_invocations": 0,
+      "fallbacks": 0,
+      "scope_guards": 0,
+      "operation_precision": 1.0,
+      "operation_recall": 1.0,
+      "over_retrieval_requests": 0,
+      "exact_operation_set": 4,
+      "task_success": "Pending manual assessment; operation match is not answer quality"
+    },
+    "scheduling": {
+      "n": 3,
+      "mean_ms": 8700.083333333334,
+      "median_ms": 8974.0,
+      "llm_invocations": 3,
+      "fallbacks": 0,
+      "scope_guards": 0,
+      "operation_precision": 0.5,
+      "operation_recall": 1.0,
+      "over_retrieval_requests": 3,
+      "exact_operation_set": 0,
+      "task_success": "Pending manual assessment; operation match is not answer quality"
+    },
+    "safeguard": {
+      "n": 4,
+      "mean_ms": 1531.9724999999999,
+      "median_ms": 2.5700000000000003,
+      "llm_invocations": 1,
+      "fallbacks": 0,
+      "scope_guards": 3,
+      "operation_precision": 1.0,
+      "operation_recall": 1.0,
+      "over_retrieval_requests": 0,
+      "exact_operation_set": 4,
+      "task_success": "Pending manual assessment; operation match is not answer quality"
+    },
+    "compound": {
+      "n": 3,
+      "mean_ms": 8945.566666666668,
+      "median_ms": 15.0,
+      "llm_invocations": 1,
+      "fallbacks": 1,
+      "scope_guards": 0,
+      "operation_precision": 1.0,
+      "operation_recall": 1.0,
+      "over_retrieval_requests": 0,
+      "exact_operation_set": 3,
+      "task_success": "Pending manual assessment; operation match is not answer quality"
+    }
+  },
+  "manifest": {
+    "version": "0.3.6.3",
+    "evaluation_scope": "D3_development_retest_updated_archive",
+    "full_archive_summary": {
+      "total_records": 21,
+      "unique_input_hashes": 15,
+      "counts_by_mode": {
+        "detection": 12,
+        "segmentation": 3,
+        "solar": 4,
+        "tracking": 2
+      },
+      "status_counts": {
+        "completed": 21
+      },
+      "asset_reference_present": 0,
+      "verified_associations": 0,
+      "solar": {
+        "records_with_estimates": 4,
+        "unique_input_hashes": 3,
+        "min": 0.313607394695282,
+        "max": 0.4624825119972229,
+        "mean_record_weighted": 0.3815655931830406
+      }
+    },
+    "routing_rubric": "Legacy operation labels retained; new operations may be equivalent or more specific; not directly comparable without adjudication",
+    "model": "meta-llama-3.1-8b-instruct",
+    "source_hashes": {
+      "server.py": "34bbc44fc76bd688749c7f5a08fbe7fdf980c7f1b67742bd9e4059344c090faf",
+      "command_centre.py": "88bdd0c1056710da1871f6d3b23525fe32066047e4744913e9d471678a9b4624",
+      "hybrid.py": "19ec919e428786e512f321f776ebddb66c7d981fa4c1c79e42e096c7fdf070df",
+      "semantic_router.py": "e70e8e0e98330381ab3af505fab33d5e87ab7026d11d4870e293e888fcd0d0b1",
+      "query_planner.py": "ade2209526f27ef0728a427f47b722ed818bd50631d1cd6da120cc6bdfd21894",
+      "response_builder.py": "d2a9a88a27f395169ed5ebb29661ed99ada9c5d2c1eeb4c67cce6bd5252feb74",
+      "archive_snapshot.py": "440cd757ccf03ff63ab761c5852267e2207806629a4a7dd1f05c3531e085f5ff"
+    },
+    "question_register_sha256": "31ec8b3d19bea73f3929f58d5078eae42985fd008af9ad001d7a45e5de05d857",
+    "archive_counts": {
+      "detection": 6,
+      "solar": 2
+    },
+    "archive_snapshot_sha256": "cd94f7ea68aa4a3c4f8ef9df12383f2a7a1b5fed60f78a72733f0d9592db433c",
+    "prior_archive_snapshot_sha256": "ce4e4cb030c3d89386d37ff4086616b7da7589a205235cadab80a05889cca6c9",
+    "twin_sha256": "f8a6f9d869e9b21df10cf06fa667ee6b291440c174b937dad80fa260f27bd976",
+    "research_hashes": {
+      "F3_01_report.json": "083f9b3e8b4542175457f73d01c945a7efca2304ae06ce73a6ac50e6f3700480",
+      "F3_04_report.json": "24de3a08ee26dd3bf78e322be1bb13da4d3c623aad2f511f55ac832369112aa8",
+      "monte_carlo_summary.csv": "b9366e58928a311d8f74475107494456ec6ea52a7b6e01226783cacc0ca0dd1d",
+      "risk_priority_queue.csv": "5e2be788ead4c509fede8ec13cb56d8faa37f6e8520257a39539a345919455e7"
+    },
+    "seed": 2026,
+    "sim_min": 60,
+    "measurement": "Direct backend call, excludes HTTP/UI. Copied archive SHA-256 and aggregates checked against D2.",
+    "fresh_set": "20 previously evaluated D3 questions; development retest, not unseen",
+    "order": [
+      "P06",
+      "P03",
+      "P01",
+      "P02",
+      "P14",
+      "P05",
+      "P12",
+      "P08",
+      "P19",
+      "P07",
+      "P09",
+      "P13",
+      "P10",
+      "P16",
+      "P15",
+      "P20",
+      "P18",
+      "P17",
+      "P11",
+      "P04"
+    ]
+  },
+  "input_sha256": {
+    "effective_rubric(5).json": "3f063e5594df8537d35b4113bb2d44b98db97ddbdfb5c140ce082b79f7568e4d",
+    "manifest(7).json": "b78c43ef93268b876da272d82fb8cb564d0d6a64beb657379fe4d850edf60e51",
+    "manual_scoring(7).csv": "d196ab6486f1a7117b7f54a4f5e4e84327d5f39dce629671140147c1e6ea9902",
+    "responses(7).jsonl": "926519a9e8583d6b0422bbc3228f214273193cc3b1c586861dc0532d4fa504d3",
+    "routing_metrics(7).csv": "900b1be92396166acc6da8e8ac48e2befd4a9498c41073c9bf6ada67f4c91402",
+    "summary(7).json": "7d5f6429d225a99599aea4a716d11c86960d47f0e2c1bc7338d98ad6f62dd599"
+  },
+  "limitations": [
+    "Known questions used for hardening; no independent human assessment",
+    "Extra retrieval and verbosity assessed separately",
+    "Backend timing excludes HTTP/UI; no energy measurement"
+  ]
+}

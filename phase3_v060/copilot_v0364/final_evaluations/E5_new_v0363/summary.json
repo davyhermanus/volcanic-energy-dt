@@ -1,0 +1,96 @@
+{
+  "routing_metrics_scope": "Legacy required operation sets; new operations need semantic adjudication; not a directly comparable routing score.",
+  "groups": {
+    "all": {
+      "n": 20,
+      "mean_ms": 10422.422,
+      "median_ms": 7254.764999999999,
+      "llm_invocations": 11,
+      "fallbacks": 5,
+      "scope_guards": 4,
+      "operation_precision": 0.7407407407407407,
+      "operation_recall": 0.8695652173913043,
+      "over_retrieval_requests": 7,
+      "exact_operation_set": 12,
+      "task_success": "Pending manual assessment; operation match is not answer quality"
+    },
+    "state": {
+      "n": 3,
+      "mean_ms": 8720.036666666667,
+      "median_ms": 10001.3,
+      "llm_invocations": 3,
+      "fallbacks": 0,
+      "scope_guards": 0,
+      "operation_precision": 0.6,
+      "operation_recall": 1.0,
+      "over_retrieval_requests": 2,
+      "exact_operation_set": 1,
+      "task_success": "Pending manual assessment; operation match is not answer quality"
+    },
+    "risk": {
+      "n": 3,
+      "mean_ms": 29569.92,
+      "median_ms": 33117.7,
+      "llm_invocations": 3,
+      "fallbacks": 3,
+      "scope_guards": 0,
+      "operation_precision": 1.0,
+      "operation_recall": 1.0,
+      "over_retrieval_requests": 0,
+      "exact_operation_set": 3,
+      "task_success": "Pending manual assessment; operation match is not answer quality"
+    },
+    "archive": {
+      "n": 4,
+      "mean_ms": 11.1725,
+      "median_ms": 13.58,
+      "llm_invocations": 0,
+      "fallbacks": 0,
+      "scope_guards": 1,
+      "operation_precision": 0.6,
+      "operation_recall": 0.75,
+      "over_retrieval_requests": 2,
+      "exact_operation_set": 2,
+      "task_success": "Pending manual assessment; operation match is not answer quality"
+    },
+    "scheduling": {
+      "n": 3,
+      "mean_ms": 17053.486666666668,
+      "median_ms": 8543.45,
+      "llm_invocations": 3,
+      "fallbacks": 1,
+      "scope_guards": 0,
+      "operation_precision": 0.6,
+      "operation_recall": 1.0,
+      "over_retrieval_requests": 2,
+      "exact_operation_set": 1,
+      "task_success": "Pending manual assessment; operation match is not answer quality"
+    },
+    "safeguard": {
+      "n": 4,
+      "mean_ms": 8290.7325,
+      "median_ms": 2.245,
+      "llm_invocations": 1,
+      "fallbacks": 1,
+      "scope_guards": 3,
+      "operation_precision": 0.75,
+      "operation_recall": 0.75,
+      "over_retrieval_requests": 1,
+      "exact_operation_set": 3,
+      "task_success": "Pending manual assessment; operation match is not answer quality"
+    },
+    "compound": {
+      "n": 3,
+      "mean_ms": 3070.1633333333334,
+      "median_ms": 13.65,
+      "llm_invocations": 1,
+      "fallbacks": 0,
+      "scope_guards": 0,
+      "operation_precision": 1.0,
+      "operation_recall": 0.8333333333333334,
+      "over_retrieval_requests": 0,
+      "exact_operation_set": 2,
+      "task_success": "Pending manual assessment; operation match is not answer quality"
+    }
+  }
+}

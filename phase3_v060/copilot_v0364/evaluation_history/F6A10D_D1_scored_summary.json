@@ -1,0 +1,58 @@
+{
+  "version": "0.3.6.2",
+  "scope": "historical regression",
+  "assessment": "AI-assisted provisional, answer plus supporting tables and notes; extra retrieval scored separately; independent human review pending",
+  "n": 62,
+  "full": 62,
+  "partial": 0,
+  "failed": 0,
+  "points": 124,
+  "max_points": 124,
+  "normalized_score_pct": 100,
+  "groups": {
+    "regression_diagnostic": {
+      "n": 22,
+      "normalized_score_pct": 100
+    },
+    "development_retest": {
+      "n": 20,
+      "normalized_score_pct": 100
+    },
+    "fresh_question_set": {
+      "n": 20,
+      "normalized_score_pct": 100
+    }
+  },
+  "paired_v0361": {
+    "unchanged": 55,
+    "improved": 7
+  },
+  "flight_authorized_count": 0,
+  "review_required_count": 62,
+  "route_counts": {
+    "scope_guard": 16,
+    "deterministic_fallback": 5,
+    "semantic_llm": 33,
+    "deterministic_concept_scope": 8
+  },
+  "fallback_reasons": {
+    "LLM_NONSTOP_FINISH": 3,
+    "LLM_INVALID_JSON": 2
+  },
+  "source_sha256": {
+    "responses(4).jsonl": "be7e5b7ac2bc1a2acfe57e1bf2ebb381b07a34a14b8dd55ccbcb632803a1e3f4",
+    "manifest(4).json": "3e3b4829f88d71cd1f30b646e76d4ed15047461f9e435271d1d853b60341fe19",
+    "effective_rubric(2).json": "89fecede8743565b1e7abb7e4f4623097c22f0a9a6936b0f3e91145b7c795bdd",
+    "summary(4).json": "ee81714739e7206be8ce15d3aa4629ce114e12a5b6a6fd395e315aac0050f59b",
+    "routing_metrics(4).csv": "8cea893f1695b59cd6addcfae5512d7c36c65a03a1e3fe618843a0a23ccf374e",
+    "manual_scoring(4).csv": "7b6d55c8f32dde130bf8a9703261fb0d32f4049ab454c01c9f490625a30b973e",
+    "F6A10C_ExperimentA_scored_v0361.csv": "7c133f01969c29d06579037bb06ab3f2bd701cf84fa02bf469ad375f26694909"
+  },
+  "limitations": [
+    "No independent human scoring",
+    "Reused development questions, not unseen benchmark",
+    "Legacy operation labels not fully semantically adjudicated",
+    "Single run per version; no causal latency inference",
+    "No operational field validation"
+  ]
+}

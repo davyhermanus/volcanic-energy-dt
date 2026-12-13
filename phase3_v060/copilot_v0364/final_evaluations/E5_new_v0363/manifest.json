@@ -1,0 +1,77 @@
+{
+  "version": "0.3.6.3",
+  "evaluation_scope": "E5_post_freeze_new_questions_updated_archive",
+  "full_archive_summary": {
+    "total_records": 21,
+    "unique_input_hashes": 15,
+    "counts_by_mode": {
+      "detection": 12,
+      "segmentation": 3,
+      "solar": 4,
+      "tracking": 2
+    },
+    "status_counts": {
+      "completed": 21
+    },
+    "asset_reference_present": 0,
+    "verified_associations": 0,
+    "solar": {
+      "records_with_estimates": 4,
+      "unique_input_hashes": 3,
+      "min": 0.313607394695282,
+      "max": 0.4624825119972229,
+      "mean_record_weighted": 0.3815655931830406
+    }
+  },
+  "routing_rubric": "Legacy operation labels retained; new operations may be equivalent or more specific; not directly comparable without adjudication",
+  "model": "meta-llama-3.1-8b-instruct",
+  "source_hashes": {
+    "server.py": "34bbc44fc76bd688749c7f5a08fbe7fdf980c7f1b67742bd9e4059344c090faf",
+    "command_centre.py": "88bdd0c1056710da1871f6d3b23525fe32066047e4744913e9d471678a9b4624",
+    "hybrid.py": "19ec919e428786e512f321f776ebddb66c7d981fa4c1c79e42e096c7fdf070df",
+    "semantic_router.py": "e70e8e0e98330381ab3af505fab33d5e87ab7026d11d4870e293e888fcd0d0b1",
+    "query_planner.py": "ade2209526f27ef0728a427f47b722ed818bd50631d1cd6da120cc6bdfd21894",
+    "response_builder.py": "d2a9a88a27f395169ed5ebb29661ed99ada9c5d2c1eeb4c67cce6bd5252feb74",
+    "archive_snapshot.py": "440cd757ccf03ff63ab761c5852267e2207806629a4a7dd1f05c3531e085f5ff"
+  },
+  "question_register_sha256": "f80edbefea36c6691b7abd05aefa90278c20725fc39a85c3ab181f3e0718987b",
+  "archive_counts": {
+    "detection": 6,
+    "solar": 2
+  },
+  "archive_snapshot_sha256": "cd94f7ea68aa4a3c4f8ef9df12383f2a7a1b5fed60f78a72733f0d9592db433c",
+  "prior_archive_snapshot_sha256": "ce4e4cb030c3d89386d37ff4086616b7da7589a205235cadab80a05889cca6c9",
+  "twin_sha256": "f8a6f9d869e9b21df10cf06fa667ee6b291440c174b937dad80fa260f27bd976",
+  "research_hashes": {
+    "F3_01_report.json": "083f9b3e8b4542175457f73d01c945a7efca2304ae06ce73a6ac50e6f3700480",
+    "F3_04_report.json": "24de3a08ee26dd3bf78e322be1bb13da4d3c623aad2f511f55ac832369112aa8",
+    "monte_carlo_summary.csv": "b9366e58928a311d8f74475107494456ec6ea52a7b6e01226783cacc0ca0dd1d",
+    "risk_priority_queue.csv": "5e2be788ead4c509fede8ec13cb56d8faa37f6e8520257a39539a345919455e7"
+  },
+  "seed": 2026,
+  "sim_min": 60,
+  "measurement": "Direct backend call, excludes HTTP/UI. Copied archive SHA-256 and aggregates checked against E4.",
+  "fresh_set": "20 new question strings authored after v0.3.6.3 source freeze; same domain and evidence condition; not independent external validation",
+  "order": [
+    "Q06",
+    "Q03",
+    "Q01",
+    "Q02",
+    "Q14",
+    "Q05",
+    "Q12",
+    "Q08",
+    "Q19",
+    "Q07",
+    "Q09",
+    "Q13",
+    "Q10",
+    "Q16",
+    "Q15",
+    "Q20",
+    "Q18",
+    "Q17",
+    "Q11",
+    "Q04"
+  ]
+}

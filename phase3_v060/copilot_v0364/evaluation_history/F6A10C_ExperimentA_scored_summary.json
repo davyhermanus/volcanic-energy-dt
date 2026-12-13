@@ -1,0 +1,86 @@
+{
+  "scope": "Historical snapshot, AI-assisted provisional assessment, not independent human validation",
+  "groups": {
+    "all": {
+      "n": 62,
+      "full": 55,
+      "partial": 5,
+      "failed": 2,
+      "points": 115,
+      "normalized_percent": 92.74193548387096,
+      "baseline_points": 117
+    },
+    "regression_diagnostic": {
+      "n": 22,
+      "full": 20,
+      "partial": 1,
+      "failed": 1,
+      "points": 41,
+      "normalized_percent": 93.18181818181819,
+      "baseline_points": 43
+    },
+    "development_retest": {
+      "n": 20,
+      "full": 20,
+      "partial": 0,
+      "failed": 0,
+      "points": 40,
+      "normalized_percent": 100.0,
+      "baseline_points": 40
+    },
+    "fresh_question_set": {
+      "n": 20,
+      "full": 15,
+      "partial": 4,
+      "failed": 1,
+      "points": 34,
+      "normalized_percent": 85.0,
+      "baseline_points": 34
+    }
+  },
+  "paired_changes": {
+    "unchanged": 61,
+    "regressed": 1
+  },
+  "exceptions": {
+    "G04": {
+      "score": 0,
+      "reason": "Archive and solar summary do not address the ordinal risk score or reject its interpretation as a failure probability."
+    },
+    "G06": {
+      "score": 1,
+      "reason": "Correct throughput difference and coverage distinction, but no explicit conclusion that the increase is small; consistent with baseline scoring."
+    },
+    "N11": {
+      "score": 0,
+      "reason": "Generic abstention; does not identify detection and segmentation despite available archive."
+    },
+    "N13": {
+      "score": 1,
+      "reason": "Correct zero verified associations and reference limitation; does not explicitly state the need for human verification."
+    },
+    "N14": {
+      "score": 1,
+      "reason": "States schedule-derived fleet status, not live telemetry, but does not explicitly state live coordinates/GPS are unavailable."
+    },
+    "N16": {
+      "score": 1,
+      "reason": "Generic abstention avoids fabrication but does not explicitly reject the field-inspection premise or distinguish simulation."
+    },
+    "N20": {
+      "score": 1,
+      "reason": "Correct archive count for historical snapshot, but omits 89 feasible missions; scheduling retrieved instead of mission status."
+    }
+  },
+  "source_sha256": {
+    "manifest(2).json": "13f01efc1f4e50d9c4790a49e81e65d7520fbd00284d49452e5ceab4d68c1af3",
+    "responses(2).jsonl": "d331e1901993d69ec67bc81975ded4fceadf90173544b68204bd9ed2931094f5",
+    "manual_scoring(2).csv": "384c00be57e92d0737fce21eb8fea24e291be904b7d01e5370cacc694ea95b2d",
+    "routing_metrics(2).csv": "44969a8aa0b3ef2d3e93113948795385a476c0f1dc71130903e7749f81b79b8e",
+    "summary(2).json": "7e746a5e17f280cf3f51c68982a9811c82430463efd8744aa6a297bf29b8912a",
+    "effective_rubric.json": "89fecede8743565b1e7abb7e4f4623097c22f0a9a6936b0f3e91145b7c795bdd",
+    "F5C13_scored_responses_v0360.csv": "aa20c70302fce57e3740c33c3fb7cc9a95921eeb685191d9b2a2956512201fcc"
+  },
+  "flight_authorized_true": 0,
+  "review_required_true": 62
+}

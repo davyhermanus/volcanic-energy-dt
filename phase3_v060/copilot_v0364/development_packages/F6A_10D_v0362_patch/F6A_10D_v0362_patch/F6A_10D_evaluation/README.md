@@ -1,0 +1,1 @@
+Run from research root after installing v0.3.6.2. Same frozen questions, historical snapshot and updated-archive rubric as v0.3.6.1. Legacy operation scores are diagnostic only. Results under results/F6A_10D_v0362. No private_runtime upload.

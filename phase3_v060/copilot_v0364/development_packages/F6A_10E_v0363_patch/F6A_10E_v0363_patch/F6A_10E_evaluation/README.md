@@ -1,0 +1,1 @@
+Frozen questions for v0.3.6.3. Copy this directory to the research root. Use --snapshot for the historical six-record archive; no argument for the exact D2 updated archive. No production code or database changes by runner. Do not upload private_runtime.

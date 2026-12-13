@@ -1,0 +1,4 @@
+Run from research root with .venv_gpu active. Stop Streamlit and Uvicorn, keep LM Studio loaded.
+Updated archive: python F6A_10C_evaluation\run_evaluation.py
+Historical: python F6A_10C_evaluation\run_evaluation.py --snapshot "PATH_TO_OLD_PRIVATE_RUNTIME_DB"
+Historical source file must match reference SHA256 exactly; never replace active DB. Both modes use a private SQLite backup. Updated mode checks audited counts and recent subset; it does not prove exact identity with the previous audit. Original question texts, IDs, hashes and shuffle seed retained. Updated answer references revised for five archive-dependent questions; semantic review still required for ambiguous scope and new operations. Legacy routing metrics retained only as diagnostics, not directly comparable to v0360. Outputs may contain private identifiers; review before sharing. Never upload private_runtime. Syntax and register integrity checked; real LM Studio execution not tested here.

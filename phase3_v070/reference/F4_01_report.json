@@ -1,0 +1,54 @@
+{
+  "stage": "F4_01",
+  "status": "passed",
+  "input_hash_checks": 5,
+  "assets": 180,
+  "provenance_links": 270,
+  "missions": 89,
+  "events": 358,
+  "snapshots": [
+    {
+      "sim_min": 0.0,
+      "deferred": 91,
+      "in_progress": 8,
+      "pending": 81
+    },
+    {
+      "sim_min": 20.0,
+      "deferred": 91,
+      "in_progress": 7,
+      "pending": 73,
+      "simulated_completed": 9
+    },
+    {
+      "sim_min": 60.0,
+      "deferred": 91,
+      "in_progress": 5,
+      "pending": 55,
+      "simulated_completed": 29
+    },
+    {
+      "sim_min": 120.0,
+      "deferred": 91,
+      "in_progress": 6,
+      "pending": 24,
+      "simulated_completed": 59
+    },
+    {
+      "sim_min": 220.98125515826771,
+      "deferred": 91,
+      "simulated_completed": 89
+    }
+  ],
+  "duplicate_replay_test": "passed",
+  "sqlite_integrity": "ok",
+  "flight_authorized": 0,
+  "live_sync_validated": false,
+  "mode": "simulation_replay",
+  "outputs": {
+    "digital_twin.sqlite": "f8a6f9d869e9b21df10cf06fa667ee6b291440c174b937dad80fa260f27bd976",
+    "twin_asset_state.csv": "73e53bdc79a6999cd296f6a32a89cf185708ca60a99a66e299721a872db63037",
+    "twin_event_log.csv": "9280af1e483a2b75780f64e74a0dc449d320f59a3d8248d1ecb2a25c02b22121",
+    "twin_snapshots.csv": "4773a3af10ac9b6256e1ebd34cf18697b26b6a6961c3ddb6d1f697aaab928e69"
+  }
+}

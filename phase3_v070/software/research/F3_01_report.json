@@ -1,0 +1,27 @@
+{
+  "stage": "F3_01",
+  "status": "passed",
+  "scenarios": 180,
+  "input_csv_hash_checks": 2,
+  "input_report_sha256": "dbe6c4a2b957b74474907b075e17066716d308c2ce11cbf3014287e5a0603857",
+  "weather_eligible_candidates": 90,
+  "weather_deferred": 90,
+  "flight_authorized": 0,
+  "reference_weight": 0.5,
+  "score_type": "uncalibrated ordinal synthetic priority",
+  "ground_truth_loaded": false,
+  "visual_replay_used_in_score": false,
+  "risk_effectiveness_validated": false,
+  "uav_scheduling_complete": false,
+  "outputs": {
+    "risk_priority_queue.csv": "5e2be788ead4c509fede8ec13cb56d8faa37f6e8520257a39539a345919455e7",
+    "risk_priority_summary.csv": "1a17d4339575f4478be3d0e39e00bad658f8f1bf2755b0a05d035925c5cfb3ce",
+    "risk_weight_sensitivity.csv": "d431081a2b8a0f08d6d78f81c84b4d0048aa489a23a898799a9336cd201fcf51"
+  },
+  "limitations": [
+    "Synthetic alert and criticality; not calibrated failure probability",
+    "Historical weather gate is not flight clearance",
+    "No spatial route, endurance or communication model yet",
+    "No independent outcome validation"
+  ]
+}

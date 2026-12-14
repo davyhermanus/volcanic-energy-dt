@@ -1,0 +1,149 @@
+{
+  "release_tag_proposed": "v0.7.0",
+  "runtime_integration_version": "0.7.0-rc1",
+  "date": "2026-12-14",
+  "provenance": "Windows CMD output and screenshot-based evaluation supplied in conversation; Linux test log generated from staged source. Not an independent replication of field performance.",
+  "windows_automated": {
+    "executions": 100,
+    "passed": 100,
+    "seconds": 3.096,
+    "integrated": 12,
+    "review": 6,
+    "migration": 1,
+    "regression": 81,
+    "initial_rc1": {
+      "passed": 97,
+      "errors": 1,
+      "error": "Windows temporary SQLite file cleanup; explicit closing fixed it"
+    },
+    "independent_cases": false
+  },
+  "human_review_api": {
+    "checks_passed": 12,
+    "checks_total": 12,
+    "initial_id_mismatch": "Short scenario identifier versus canonical asset identifier; resolved by canonical ID",
+    "stale_request": "HTTP 409; no extra event"
+  },
+  "functional": {
+    "desktop_acceptance": true,
+    "responsive_web_revocation": true,
+    "manual_refresh_sync": true,
+    "overlay_active_sequence": [
+      0,
+      1,
+      0
+    ],
+    "audit_event_sequence": [
+      3,
+      4,
+      5
+    ],
+    "reviewed_evidence_records": 2,
+    "active_final": 0,
+    "physical_verification": false,
+    "flight_authorization": false,
+    "simulation_minute": 60,
+    "simulation_counts": {
+      "deferred": 91,
+      "pending": 55,
+      "in_progress": 5,
+      "simulated_completed": 29
+    },
+    "copilot_scores": {
+      "before_patch_Q01_Q04": [
+        1,
+        2,
+        2,
+        2
+      ],
+      "after_patch_Q01R_Q05": [
+        2,
+        2
+      ],
+      "cumulative_selected": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "note": "AI-assisted screenshot rubric; not blinded or independent; Q01 retest in changed ledger state; no paired performance improvement claim"
+    },
+    "latest_persistence": "Five events across two evidence records confirmed by direct read-only SQLite query; zero active associations."
+  },
+  "integrity_last_observed": {
+    "records": 26,
+    "distinct_hashes": 16,
+    "modes": {
+      "detection": 14,
+      "segmentation": 4,
+      "solar": 5,
+      "tracking": 3
+    },
+    "completed": 26,
+    "evidence_rows_sha256": "ad49b02b3a721dd3020be3745e166ffc315f92d786bb268f732de0deff367f7a",
+    "twin_sha256": "f8a6f9d869e9b21df10cf06fa667ee6b291440c174b937dad80fa260f27bd976",
+    "timing": "Historical pre-routing-patch baseline; see final_post_patch_integrity for the matching post-patch check."
+  },
+  "https": {
+    "without_token": 401,
+    "invalid_token": 401,
+    "valid_token": 200,
+    "note": "Windows curl --ssl-no-revoke local test only; no comprehensive security audit; previously exposed credential rotation deferred."
+  },
+  "limitations": [
+    "PC browser only, no physical smartphone validation",
+    "synthetic association, no physical verification or actual flight",
+    "manual refresh rather than push synchronization",
+    "reviewer name self-reported; shared role token, not individual identity",
+    "runtime artifacts and weights excluded; full runtime reproduction requires original inputs",
+    "source snapshot retains rc1 runtime label and historical README/launcher"
+  ],
+  "final_post_patch_integrity": {
+    "status": "passed",
+    "mode": "dry_run",
+    "before": {
+      "total": 26,
+      "distinct_hashes": 16,
+      "modes": {
+        "detection": 14,
+        "segmentation": 4,
+        "solar": 5,
+        "tracking": 3
+      },
+      "statuses": {
+        "completed": 26
+      }
+    },
+    "evidence_rows_sha256": "ad49b02b3a721dd3020be3745e166ffc315f92d786bb268f732de0deff367f7a",
+    "twin_sha256": "f8a6f9d869e9b21df10cf06fa667ee6b291440c174b937dad80fa260f27bd976",
+    "ledger_exists": true
+  },
+  "final_direct_ledger_verification": {
+    "status": "passed",
+    "mode": "read_only",
+    "total_events": 5,
+    "reviewed_evidence_records": 2,
+    "active_associations": 0,
+    "decision_sequence": [
+      "accepted",
+      "revoked",
+      "rejected",
+      "accepted",
+      "revoked"
+    ],
+    "scope_valid": true,
+    "evidence_digest_mismatches": 0,
+    "twin_digest_mismatches": 0,
+    "triggers": [
+      "f6c_review_no_delete",
+      "f6c_review_no_update"
+    ],
+    "trigger_scope": "Existence verified; enforcement not retested by this read-only query."
+  },
+  "publication_security": {
+    "known_token_scan": "No exact match of the two supplied existing tokens in the current Git index before documentation update.",
+    "credential_rotation": "deferred",
+    "limitations": "Not a complete credential, Git history, or security audit. Do not use exposed credentials on publicly accessible services."
+  }
+}

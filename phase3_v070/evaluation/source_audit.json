@@ -1,0 +1,33 @@
+{
+  "input_zip_sha256": "9f2211a429d97b86d5c0972873f0ca1a8dde6a43bb962914b0512bfe94aa116c",
+  "input_files": 47,
+  "preserved_files": 46,
+  "excluded_duplicate": "test_f6c_prepare_fixed.py",
+  "restored_research_files": {
+    "monte_carlo_summary.csv": "b9366e58928a311d8f74475107494456ec6ea52a7b6e01226783cacc0ca0dd1d",
+    "risk_priority_queue.csv": "5e2be788ead4c509fede8ec13cb56d8faa37f6e8520257a39539a345919455e7",
+    "F3_04_report.json": "24de3a08ee26dd3bf78e322be1bb13da4d3c623aad2f511f55ac832369112aa8",
+    "F3_01_report.json": "083f9b3e8b4542175457f73d01c945a7efca2304ae06ce73a6ac50e6f3700480"
+  },
+  "zip_crc": "PASS",
+  "python_compile": "PASS",
+  "javascript_checked": [
+    "data.js",
+    "review.js",
+    "sw.js",
+    "inspection.js",
+    "app.js"
+  ],
+  "credential_pattern_scan_hits": [],
+  "scan_limitation": "Heuristic pattern scan plus review of authentication code; not proof of absence of every possible secret or redistribution permission. Fixture credentials are test-only.",
+  "linux_tests": 100,
+  "dependencies": {
+    "fastapi": "0.128.2",
+    "starlette": "0.50.0",
+    "httpx": "0.28.1",
+    "pydantic": "2.13.5",
+    "requests": "2.32.5",
+    "Pillow": "12.3.0",
+    "python-multipart": "0.0.29"
+  }
+}

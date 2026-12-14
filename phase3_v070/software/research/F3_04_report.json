@@ -1,0 +1,22 @@
+{
+  "stage": "F3_04",
+  "status": "passed",
+  "seed": 2026,
+  "runs": 1000,
+  "evaluations": 27000,
+  "input_hash_checks": 3,
+  "feasible": 89,
+  "flight_authorized": 0,
+  "ground_truth_loaded": false,
+  "limitations": [
+    "Random queue and tie order only; fixed candidates, spatial positions, weather and mission durations",
+    "All arrivals at zero; not dynamic arrival simulation",
+    "Risk-weighted metrics are policy-aligned, not independent failure outcomes",
+    "CI reflects Monte Carlo mean conditional on fixed scenarios, not field uncertainty"
+  ],
+  "outputs": {
+    "monte_carlo_runs.csv": "0eb1a43a489a862da2ebc797260f6216dfc8072b1fefa12f1b588cde0ab8eaab",
+    "monte_carlo_summary.csv": "b9366e58928a311d8f74475107494456ec6ea52a7b6e01226783cacc0ca0dd1d",
+    "paired_policy_differences.csv": "938b34469c2b4720302b051bf2481b9a9bec8994f244d93d8952c2067059e421"
+  }
+}

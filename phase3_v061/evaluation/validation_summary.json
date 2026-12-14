@@ -1,0 +1,148 @@
+{
+  "provenance": "Manually transcribed summary of user-supplied Windows CMD outputs, 2026-12-14; not raw automated logs.",
+  "date": "2026-12-14",
+  "windows_unit_tests": {
+    "review": {
+      "executions": 6,
+      "passed": 6,
+      "seconds": 0.862
+    },
+    "copilot_regression": {
+      "executions": 81,
+      "passed": 81,
+      "seconds": 0.121
+    },
+    "note": "Repeated tests included; not 87 independent cases."
+  },
+  "container_recheck": {
+    "migration_and_review_executions": 7,
+    "passed": 7,
+    "seconds": 0.202,
+    "warning": "ResourceWarning: unclosed SQLite connections in test execution; no test failure."
+  },
+  "actual_database_checks": [
+    {
+      "id": "R01",
+      "name": "Reviewer access control",
+      "result": "PASS",
+      "observed": "401 without reviewer token"
+    },
+    {
+      "id": "R02",
+      "name": "Initial status",
+      "result": "PASS",
+      "observed": "200; empty history"
+    },
+    {
+      "id": "R03",
+      "name": "Invalid asset",
+      "result": "PASS",
+      "observed": "404; no event persisted"
+    },
+    {
+      "id": "R04",
+      "name": "Accept",
+      "result": "PASS",
+      "observed": "accepted; synthetic association true"
+    },
+    {
+      "id": "R05",
+      "name": "History retrieval",
+      "result": "PASS",
+      "observed": "200; one accepted event"
+    },
+    {
+      "id": "R06A",
+      "name": "Stale request",
+      "result": "PASS",
+      "observed": "409; one event unchanged"
+    },
+    {
+      "id": "R06B",
+      "name": "Revoke",
+      "result": "PASS",
+      "observed": "201; synthetic association false"
+    },
+    {
+      "id": "R06C",
+      "name": "History preservation",
+      "result": "PASS",
+      "observed": "200; two events retained"
+    },
+    {
+      "id": "R07",
+      "name": "Reject",
+      "result": "PASS",
+      "observed": "201; three events retained"
+    },
+    {
+      "id": "R08",
+      "name": "Evidence integrity",
+      "result": "PASS",
+      "observed": "26 rows; digest identical"
+    },
+    {
+      "id": "R09",
+      "name": "Replay integrity",
+      "result": "PASS",
+      "observed": "file SHA-256 identical"
+    },
+    {
+      "id": "R10",
+      "name": "Persistence after restart",
+      "result": "PASS",
+      "observed": "200; same three events and latest rejected"
+    }
+  ],
+  "evidence": {
+    "total": 26,
+    "distinct_input_hashes": 16,
+    "completed": 26,
+    "modes": {
+      "detection": 14,
+      "segmentation": 4,
+      "solar": 5,
+      "tracking": 3
+    },
+    "rows_sha256_before_and_after": "ad49b02b3a721dd3020be3745e166ffc315f92d786bb268f732de0deff367f7a"
+  },
+  "replay_sha256_before_and_after": "f8a6f9d869e9b21df10cf06fa667ee6b291440c174b937dad80fa260f27bd976",
+  "review_lifecycle": {
+    "scope": "synthetic_demo",
+    "asset_id": "SYN-ASSET-SYN-0101",
+    "events": [
+      {
+        "decision": "accepted",
+        "utc": "2026-12-14T06:32:01.262648+00:00",
+        "active": true
+      },
+      {
+        "decision": "revoked",
+        "utc": "2026-12-14T06:35:29.549322+00:00",
+        "active": false
+      },
+      {
+        "decision": "rejected",
+        "utc": "2026-12-14T06:38:34.600490+00:00",
+        "active": false
+      }
+    ],
+    "physical_association_verified": false,
+    "flight_authorized": false,
+    "retrieved_after_restart_utc": "2026-12-14T07:05:31Z"
+  },
+  "security": {
+    "https_no_token": 401,
+    "https_invalid_token": 401,
+    "https_valid_token": 200,
+    "backend_binding": "127.0.0.1:8000",
+    "note": "HTTPS checks before final restart; local CA revocation check disabled for curl test only. Reviewer secret rotation and final network access audit pending."
+  },
+  "issues": [
+    "Short UI ID vs canonical backend ID; canonical ID retest passed; UI mapping pending.",
+    "Missing expected_event_id returned 409; retest passed.",
+    "401 after restart resolved by inherited CMD environment.",
+    "Reviewer label is self-reported, not individually authenticated.",
+    "No physical verification, live synchronization or mobile-device validation."
+  ]
+}

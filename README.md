@@ -114,3 +114,8 @@ See [Phase II reproducibility supplement](phase2_v050/README.md).
 ## Phase III — Functional Digital Twin and Local LLM Copilot
 
 See [Copilot hardening checkpoint](phase3_v060/copilot_v0364/README.md). The next milestones are final desktop validation, F6B cross-device validation, F6C human-verified closed-loop updates and F7 integrated evaluation.
+
+
+## Physical smartphone validation (v0.7.1)
+
+Supplementary controlled testing on 15 December 2026 is documented in [mobile_validation_v071](mobile_validation_v071/README.md). The v0.7.0 software remains unchanged; the additional evidence covers smartphone HTTPS access, server-side AI workflows, Copilot, synthetic human review and smartphone-to-desktop readback. The 19-check read-only integrity audit passed. No new model-accuracy or field deployment claim is made.

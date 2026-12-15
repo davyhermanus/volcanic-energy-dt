@@ -1,0 +1,87 @@
+{
+  "audit": "WP14 read-only verification v2",
+  "status": "PASS",
+  "checks": {
+    "runtime_quick_check_ok": true,
+    "live_software_matches_release_manifest": true,
+    "pwa_matches_tag": true,
+    "evidence_total_30": true,
+    "mode_counts_expected": true,
+    "all_completed": true,
+    "four_smartphone_ids_match": true,
+    "original_26_rows_unchanged": true,
+    "original_26_modes_statuses_hash_count": true,
+    "replay_file_matches_baseline_and_report": true,
+    "six_events": true,
+    "three_reviewed_records": true,
+    "one_active_association": true,
+    "expected_decision_sequence": true,
+    "latest_tracking_accepted_on_expected_asset": true,
+    "scope_synthetic_only": true,
+    "ledger_evidence_digests_match": true,
+    "recorded_twin_digests_match_actual_replay": true,
+    "append_only_trigger_names_present": true
+  },
+  "live_software_files_checked": 50,
+  "software_mismatch_paths": [],
+  "evidence_total": 30,
+  "distinct_evidence_digests": 20,
+  "modes": {
+    "detection": 15,
+    "tracking": 4,
+    "solar": 6,
+    "segmentation": 5
+  },
+  "statuses": {
+    "completed": 30
+  },
+  "selected_evidence": {
+    "1ef1a776-3b8a-48fc-a2a3-16c78172bb4e": {
+      "present": true,
+      "mode": "tracking",
+      "status": "completed"
+    },
+    "a61e1b77-ed22-4824-9b31-aa50d0c53efd": {
+      "present": true,
+      "mode": "solar",
+      "status": "completed"
+    },
+    "ff4f7b61-f1c6-457e-82cf-43b542f7a5e4": {
+      "present": true,
+      "mode": "segmentation",
+      "status": "completed"
+    },
+    "5b3a25b8-67a1-4c0a-8249-0fc63ee8e6d9": {
+      "present": true,
+      "mode": "detection",
+      "status": "completed"
+    }
+  },
+  "original_evidence_rows": 26,
+  "original_evidence_rows_sha256": "ad49b02b3a721dd3020be3745e166ffc315f92d786bb268f732de0deff367f7a",
+  "expected_original_rows_sha256": "ad49b02b3a721dd3020be3745e166ffc315f92d786bb268f732de0deff367f7a",
+  "all_evidence_rows_sha256": "16292d92dd0858e837cfd28b22bf8550806ce066aeea65f46248e867fa76a7ed",
+  "actual_twin_sha256": "f8a6f9d869e9b21df10cf06fa667ee6b291440c174b937dad80fa260f27bd976",
+  "expected_twin_sha256": "f8a6f9d869e9b21df10cf06fa667ee6b291440c174b937dad80fa260f27bd976",
+  "review_events": 6,
+  "reviewed_evidence_records": 3,
+  "active_associations": 1,
+  "active_asset_ids": [
+    "SYN-ASSET-SYN-0001"
+  ],
+  "decision_sequence": [
+    "accepted",
+    "revoked",
+    "rejected",
+    "accepted",
+    "revoked",
+    "accepted"
+  ],
+  "ledger_evidence_digest_mismatches": 0,
+  "recorded_twin_digest_mismatches": 0,
+  "triggers": [
+    "f6c_review_no_delete",
+    "f6c_review_no_update"
+  ],
+  "limitations": "Ledger digests are compared to recorded evidence digests, not rehashed input media. Original 26 database rows and actual replay file are hashed; trigger names are checked, enforcement not retested. Inspection report values, image rights and full secret audit remain separate. Tracking-to-solar link is synthetic only. No writes to runtime or model runs."
+}

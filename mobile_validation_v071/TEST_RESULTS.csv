@@ -1,0 +1,9 @@
+test,observation,processing_seconds_including_model_loading,basis,limitation
+connectivity,Android smartphone Chrome; HTTPS via smartphone hotspot; emergency intranet; server connected,,screenshots,"Local controlled connection, not outage-resilience certification"
+detection,2 glass insulator candidates; confidence 0.280 and 0.271,6.0,Powerline2/4,Uncalibrated confidence; no ground truth confirmed
+segmentation,background 18.2%; eruption column 13.6%; land 42.8%; ash 21.0%; non-ash 4.4%; lava 0.0%; combined column+ash 34.6%,10.14,Segmentation-hp1-4,"Predicted pixel fractions, not ash concentration or accuracy; original forward equivalence unverified"
+solar,Predicted label 0.5512,9.16,solar-panel-hp1/2,"Original training label scale, not measured watts or verified percentage loss"
+tracking,64 of first 120 frames with IDs; 12 FPS source; H.264,10.01,trackinhp-1/2,Session-local IDs; not tracking accuracy or throughput benchmark
+copilot,"Minute 60; 5 active/3 idle of 8; 55 pending; top 3 solar 0.68, two substations 0.475",,User supplied response text in chat,No screenshot of successful smartphone answer in this archive; no isolated LLM latency or independent grading
+human review,"6 audit events; one active synthetic association, tracking evidence linked to synthetic solar asset SYN-0001",,reviewhp2-6 and desktop ledger,Synthetic association only; cross-type pairing is not physical validation; reverse revoke not performed
+cross-client,Desktop shows same accepted evidence/asset and 30 uploaded records; 29 simulated completions unchanged,,"Desktop overview, ledger and archive screenshots",Manual refresh/reload; not push synchronization; read-only archive and ledger audit passed; individual report values not independently checked

@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.7.1 — Physical Smartphone and Emergency Intranet Validation
+
+Documentation and supplementary functional evidence for the 15 December 2026 controlled test. Existing v0.7.0 code and tagged release are preserved. Adds physical smartphone connectivity, four server-side visual AI workflows, Copilot interaction, synthetic human review and smartphone-to-desktop readback. The UI showed 30 evidence records, six audit events and one active synthetic association; the simulated mission counts remained unchanged in the displayed reference replay. The subsequent read-only audit passed all 19 checks, including unchanged baseline evidence rows and actual replay hash, and 50 software-file comparisons. No input-media rehash or trigger-enforcement retest was performed. No new accuracy or field deployment claim is made.
+
+
 ## v0.6.0 (2026-12-14) — Copilot Hardening and Regression Research Checkpoint
 
 - Added Phase III functional Digital Twin prototype, local LLM Copilot and Command Centre research artifacts.
